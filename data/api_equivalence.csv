@@ -1,0 +1,1 @@
+event_id,period,app_slug,provider,model,uncached_input_tokens,cached_input_tokens,output_tokens,input_rate_per_1m_usd,cached_rate_per_1m_usd,output_rate_per_1m_usd,rate_source,notes

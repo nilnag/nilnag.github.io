@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nil Nag — Honest $0.99 Open-Source Mobile Apps</title>
+  <subtitle>Release notes, open-finance snapshots, User Letters, principles, and ethical app recommendations. Zero cookies, zero trackers.</subtitle>
+  <link href="https://nilnag.github.io/"/>
+  <link href="https://nilnag.github.io/feed.xml" rel="self" type="application/atom+xml"/>
+  <id>https://nilnag.github.io/</id>
+  <updated>2026-12-29T15:00:00Z</updated>
+  <author>
+    <name>Nil Nag</name>
+    <email>nilnag@stevenhay.com</email>
+  </author>
+  <entry>
+    <title>Open Finances, 12 Principles, and Public Watchtowers Published</title>
+    <id>https://nilnag.github.io/finances.html#2026-Q4-prelaunch</id>
+    <link href="https://nilnag.github.io/finances.html#2026-Q4-prelaunch"/>
+    <updated>2026-12-29T15:00:00Z</updated>
+    <summary>Ahead of finishing Shrinkroll and Glovebook, Nil Nag published its Day-0 double-entry financial ledger snapshot, dual cost view (actual allocated vs. theoretical API rates), 2026-Q4 User Letter, 12 principles with honest check statuses (principles.html), and six public strategic watchtowers.</summary>
+  </entry>
+</feed>

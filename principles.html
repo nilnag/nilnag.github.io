@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Principles, Watchtowers &amp; Asset Register — Nil Nag</title>
+  <meta name="description" content="Nil Nag&#x27;s 12 operating principles (with honest status labels), six public strategic watchtowers, WT-05 Phase 3 precedence matrix, and studio asset register.">
+  <link rel="canonical" href="https://nilnag.github.io/principles.html">
+  <link rel="alternate" type="application/atom+xml" title="Nil Nag Updates" href="https://nilnag.github.io/feed.xml">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nil Nag">
+  <meta property="og:url" content="https://nilnag.github.io/principles.html">
+  <meta property="og:title" content="Principles, Watchtowers &amp; Asset Register — Nil Nag">
+  <meta property="og:description" content="Nil Nag&#x27;s 12 operating principles (with honest status labels), six public strategic watchtowers, WT-05 Phase 3 precedence matrix, and studio asset register.">
+  <meta property="og:image" content="https://nilnag.github.io/og-image.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Nil Nag — Honest $0.99 mobile apps. Zero nags, zero ads, zero tracking.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Principles, Watchtowers &amp; Asset Register — Nil Nag">
+  <meta name="twitter:description" content="Nil Nag&#x27;s 12 operating principles (with honest status labels), six public strategic watchtowers, WT-05 Phase 3 precedence matrix, and studio asset register.">
+  <meta name="twitter:image" content="https://nilnag.github.io/og-image.png">
+  <meta name="twitter:image:alt" content="Nil Nag — Honest $0.99 mobile apps. Zero nags, zero ads, zero tracking.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img src="icon.png" width="30" height="30" alt="">
+        <span>Nil Nag</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="mission.html">Mission</a>
+        <a href="recommended.html">Recommended</a>
+        <a href="finances.html">Finances</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Principles, watchtowers &amp; asset register</h1>
+      <p class="lead">Everything Nil Nag promises lives here alongside its exact verification status—distinguishing what automated checks enforce <strong>today</strong> from manual reviews and <strong>planned Phase 2B</strong> app tests. The watchtower tables below are generated directly from our single source register.</p>
+
+      <section aria-labelledby="principles-heading">
+        <h2 id="principles-heading">The 12 principles &amp; traceability matrix</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Principle</th>
+                <th>Status</th>
+                <th>Check / Limit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>P-01</strong></td><td>Fair, flat pricing ($0.99 once for simple tools; Update Pass for complex apps; no prices or third-party trademarks in App Store metadata)</td><td><span class="badge-ok">Automated today</span> (metadata) / <span class="badge-watch">Manual</span> (ASC)</td><td>Metadata lint checks Titles &le;30 chars, Subtitles &le;30 chars, keyword tokens &gt;2 chars &amp; &le;100 UTF-8 bytes, exact byte-count labels in the marketing plan, zero <code>$</code>, and our reviewed trademark/competitor blocklist across the marketing plan and both POC specs. Zero StoreKit <em>purchase</em> code (one-time <code>AppStore.requestReview(in:)</code> permitted).</td></tr>
+              <tr><td><strong>P-02</strong></td><td>Zero in-app ads, zero ad revenue, and $0.00 paid user-acquisition ads</td><td><span class="badge-ok">Automated today</span> (ledger) / <span class="badge-watch">Planned Phase 2B</span> (apps)</td><td>Fixed account contract blocks unreviewed accounts, unapproved app income slugs, and any nonzero debit/credit on protected ad accounts. Cannot detect a human mislabeling an expense under another category.</td></tr>
+              <tr><td><strong>P-03</strong></td><td>Zero tracking &amp; privacy by default (<code>Data Not Collected</code>)</td><td><span class="badge-ok">Automated today</span> (site) / <span class="badge-watch">Planned Phase 2B</span> (apps)</td><td>HTML parser audit scans every <code>site/*.html</code> raw attribute list for scripts, iframes, objects, embeds, event handlers, any inline <code>style</code> attribute, <code>&lt;meta&gt;</code> refresh, and external/unsafe URLs (normalizing control chars and backslashes); CSS blocks backslashes/escapes, <code>@import</code>, <code>url(</code>, and <code>image-set(</code>; <code>site/feed.xml</code> is XML-parsed with XHTML child elements and all text nodes scanned and page/anchor-resolved. GitHub Pages itself logs standard HTTP requests under GitHub&rsquo;s privacy statement.</td></tr>
+              <tr><td><strong>P-04</strong></td><td>Local-first architecture &amp; $0.00 marginal server cost</td><td><span class="badge-ok">Automated today</span> (ledger) / <span class="badge-watch">Planned Phase 2B</span> (apps)</td><td>Fixed account contract blocks nonzero server spend or unreviewed hosting accounts; Airplane Mode QA runs on real devices before release.</td></tr>
+              <tr><td><strong>P-05</strong></td><td>Non-destructive safety &amp; full local data portability</td><td><span class="badge-watch">Planned Phase 2B</span></td><td>Full <code>ShrinkrollCoreTests</code> (post-save <code>PHAsset</code> checks, recovery states) and <code>GlovebookCoreTests</code> (SHA-256 backup round-trip, RFC-4180 CSV, EXIF strip) must pass before submission.</td></tr>
+              <tr><td><strong>P-06</strong></td><td>Open app source (<code>GNU AGPL-3.0</code>) &amp; brand protection (<code>CC BY-NC-ND 4.0</code> + trademarks)</td><td><span class="badge-watch">Manual today</span></td><td>Applies <code>AGPL-3.0</code> to covered app source code (site, org profile, and art helper scripts stay <code>CC BY-NC-ND 4.0</code>). Provides source-inspection access and obligates lawful redistributors to disclose source; does not verify or guarantee fork behavior.</td></tr>
+              <tr><td><strong>P-07</strong></td><td>Native Swift 6 craft, accessibility &amp; zero review nags</td><td><span class="badge-watch">Planned Phase 2B</span></td><td>Strict concurrency, signing verification, VoiceOver button alternatives, and at most one production <code>AppStore.requestReview(in:)</code> prompt per install (never consumed by TestFlight).</td></tr>
+              <tr><td><strong>P-08</strong></td><td>Open ecosystem (recommend good peers instead of cloning)</td><td><span class="badge-watch">Manual today</span></td><td>12 live-verified peer apps published on <a href="recommended.html">recommended.html</a> (audited Dec 29, 2026).</td></tr>
+              <tr><td><strong>P-09</strong></td><td>Open, double-entry finances (dual cost view + per-app sales)</td><td><span class="badge-ok">Automated today</span></td><td>Whole-cent balance check, single-purpose prepaid transactions, chronological dated running-balance checks, Cash Flow reconciliation, signed equity, formula-injection guard, period-matched API coverage, and snapshot freshness run before every site publish. Unaudited self-prepared books.</td></tr>
+              <tr><td><strong>P-10</strong></td><td>Anti-rug-pull posture, zero VC &amp; 90-day sunset/fork pledge</td><td><span class="badge-watch">Public pledge</span></td><td>Non-binding under sole proprietorship; subject to death, legal orders, App Store removal, or urgent security issues. Watchtower <strong>WT-02</strong> tracks institutional lock-in.</td></tr>
+              <tr><td><strong>P-11</strong></td><td>Tax-defensible mixed-use splits &amp; private personal totals</td><td><span class="badge-ok">Automated today</span> (caps) / <span class="badge-watch">CPA review</span></td><td>Chronological unified cap binds each allocation to its role, service month(s), and exact Month-12 residual. Regex normalizes hyphens/underscores (blocking forms such as <code>AI_50pct</code>, <code>AI-50-pct</code>, <code>AI-1-of-2</code>, <code>AI50%</code>, <code>AI50pct</code>, <code>2027-01-40%</code>, and <code>out of</code>) across allocation IDs, items, notes, and journal <code>tx_id</code>, <code>allocation_id</code>, and descriptions (prose words like &ldquo;half&rdquo; and <code>evidence_ref</code> URLs rely on human review). Personal AI totals, hours, and share percentages stay in gitignored <code>finances/private/</code>. Because Apple&rsquo;s $99/yr fee is public, the Apple dollar share can let readers approximate active app count on that account.</td></tr>
+              <tr><td><strong>P-12</strong></td><td>Honest marketing &amp; ultra-low manual support overhead</td><td><span class="badge-ok">Automated today</span> (plan format) / <span class="badge-watch">Phase 3</span></td><td>Measured via App Store Connect and support volume (<code>&lt;1</code> request per 100 buyers). Plan structure checks cannot verify factual honesty; human/cross-provider reviews handle claims.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="watchtowers" aria-labelledby="watchtowers-heading">
+        <h2 id="watchtowers-heading">Public strategic watchtowers</h2>
+        <p class="muted">Generated automatically from <code>docs/WATCHTOWERS.md</code> so this page and <a href="finances.html">finances.html</a> can never drift out of sync.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Watchtower</th>
+                <th>Current Status</th>
+                <th>Trigger Threshold</th>
+                <th>Planned Action</th>
+                <th>Public Rationale</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr><td><strong>WT-01</strong></td><td>Legal Entity (Sole Proprietor → Single-Member LLC)</td><td>Sole Proprietor (pre-launch, <code>$0</code> formation cost)</td><td>Trailing 12-month gross revenue <strong><code>≥$5,000</code></strong>, OR steady-state net surplus <strong><code>≥$500/mo</code> for 3 consecutive months</strong>, OR launching a higher-liability category (health/medical/legal/tax), OR hiring paid contractors</td><td>Form a Single-Member LLC, obtain EIN + D-U-N-S, open dedicated business bank account, migrate Apple Developer membership to Organization, and confirm state filing fees with a CPA</td><td>Keeps early overhead at <code>$0</code> during validation while drawing a clear liability and scale line</td></tr>
+            <tr><td><strong>WT-02</strong></td><td>Long-Term Mission Lock (For-Profit → Non-Profit / Fiscal Sponsor / Steward-Owned)</td><td>Watching (repos isolated in <code>github.com/nilnag</code>; zero VC; Apple Dev account shared until <code>WT-01</code>)</td><td>Sustained net surplus <strong><code>≥$25,000/yr</code></strong>, OR <strong><code>≥5</code> live apps with <code>≥5,000</code> active buyers</strong> requesting continuity assurances, OR founder succession planning</td><td>Consult non-profit &amp; IP counsel on Fiscal Sponsorship (SFC / Open Collective), Public Benefit LLC / Steward Trust, Independent Non-Profit Operator (Ghost model), or Foundation-owned hybrid (Proton / Signal)</td><td>Avoids premature Form 1023/1024 overhead pre-revenue while keeping an explicit institutional path open</td></tr>
+            <tr><td><strong>WT-03</strong></td><td>Tax, Banking &amp; Small Business Program Readiness</td><td>Pre-revenue (<code>$0.00</code> sales; Dec 2026 business allocations active)</td><td><strong>(a)</strong> 1–2 Apple fiscal months before POC #1 launch; <strong>(b)</strong> First App Store payout; <strong>(c)</strong> Whole-return federal tax expected <strong><code>≥$1,000/yr</code></strong> (after withholding, credits, safe harbors) or net SE earnings <strong><code>≥$400/yr</code></strong>; <strong>(d)</strong> Annual tax season</td><td><strong>(a)</strong> Enroll in Apple Small Business Program (confirm associated-account eligibility; 15% starts 15 days after approval fiscal month ends); <strong>(b)</strong> Open separate checking account; <strong>(c)</strong> Review Form 1040-ES &amp; Schedule SE with CPA; <strong>(d)</strong> Prepare Schedule C (2026 Line 27b / Part V) <strong>with a CPA</strong> using <code>finances/reports/schedule-c-summary.md</code></td><td>Prevents missing the 15% launch effective date, separates studio cash, and aligns tax triggers with actual IRS rules</td></tr>
+            <tr><td><strong>WT-04</strong></td><td>Trademark &amp; Custom Domain (<code>nilnag.app</code> / <code>nilnag.com</code>)</td><td>No custom domain (<code>nilnag.github.io</code>, <code>$0/yr</code>); USPTO Trademark Search pending</td><td><strong>(a)</strong> Before POC #1 App Store submission; <strong>(b)</strong> Launch week or Cash Break-Even (<code>≥40</code> sales/mo); <strong>(c)</strong> Annual net surplus <strong><code>≥$10,000/yr</code></strong></td><td><strong>(a)</strong> Run formal <strong>USPTO Trademark Search</strong> (Class 9/42, <code>tmsearch.uspto.gov</code>); <strong>(b)</strong> Optionally register <code>nilnag.app</code> (~<code>$14/yr</code>) for press credibility; <strong>(c)</strong> Evaluate formal USPTO trademark registration with IP counsel</td><td>Avoids unnecessary pre-launch spend while checking conflicts before publishing store listings</td></tr>
+            <tr><td><strong>WT-05</strong></td><td>Phase 3 60-Day Viability, Search Attribution &amp; Pricing Pivot</td><td>Armed for Phase 3 (portfolio Day 1 = POC #2 launch; each app also runs its own Days 31–60 clock)</td><td>Evaluated top-to-bottom under the 5-rule precedence matrix (first match wins) using <strong>App Store Connect App Analytics (<code>Source Type = App Store Search</code>)</strong></td><td>Apply the <code>WT-05</code> Phase 3 Precedence Decision Matrix (published at <code>principles.html#watchtowers</code>)</td><td>Prevents referral spikes or blended 60-day averages from masking weak evergreen App Store search demand</td></tr>
+            <tr><td><strong>WT-06</strong></td><td>Per-App Financial Granularity Risk</td><td>Per-app net sales ON (default)</td><td>Documented evidence of a targeted clone swarm or keyword hijack linked specifically to disclosing an obscure future app&#x27;s revenue (noting competitors can legally price down to <code>$0.29</code> or <code>$0</code>+ads regardless)</td><td>Review evidence publicly; move only the affected app to studio totals and log the decision and evidence on <code>site/finances.html</code></td><td>Maximizes openness by default while keeping a narrow, transparent safety valve</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>WT-05 &mdash; Phase 3 precedence decision matrix</h3>
+        <p class="muted">Rules are evaluated strictly top-to-bottom (<strong>first match wins</strong>). Definitions below are generated directly from <code>docs/WATCHTOWERS.md</code>:</p>
+        <ul class="clean-list">
+          <li><strong>Clocks:</strong> Portfolio Day 1 = <strong>POC #2 (<code>Glovebook</code>)</strong> launch date (governs Rule 2 combined break-even). Each app&#x27;s own <strong>Days 31–60</strong> clock governs steady-state Search attribution (Rules 3–5). <strong>Day 30 is an Interim Check only</strong>—final Go/No-Go decisions wait until complete Days 31–60 windows exist for both apps.</li>
+          <li><strong>Refund proration for Search units:</strong> Same-window denominator per app, rounded <code>ROUND_HALF_UP</code> per app before summing: <code>net_search_units_app = round_half_up(search_units_31_60 × (1 - refund_units_31_60 / gross_units_31_60))</code> (if <code>gross_units_31_60 == 0</code>, result is <code>0</code>). Example: <code>300</code> gross, <code>2</code> refunds, <code>75</code> Search → <code>74.5</code> → <strong><code>75</code> (<code>ROUND_HALF_UP</code>) → Rule 3 Go</strong>.</li>
+          <li><strong>Stagger overlap disclosure:</strong> With a 3-week stagger, Glovebook launches on <strong>Shrinkroll Day 22</strong> (inside Shrinkroll&#x27;s Days 1–30 window), so only the Week 8 Day-30 Interim Check post overlaps Shrinkroll&#x27;s Days 31–60 window (disclosed explicitly in the report).</li>
+        </ul>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Rule / Scenario</th>
+                <th>Window &amp; Attribution</th>
+                <th>Target / Trigger</th>
+                <th>Outcome &amp; Action</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr><td><strong>Rule 1 — Quality / Support Stop</strong> *(overrides Go)*</td><td>Rolling 30 days (per app)</td><td>Rating <strong><code>&lt;4.5★</code></strong>, OR refunds <strong><code>≥2%</code></strong>, OR support <strong><code>&gt;2</code> tickets / 100 buyers</strong></td><td><strong>HOLD &amp; FIX</strong> — Pause expansion and fix bugs/UX/defaults before adding App #3</td></tr>
+            <tr><td><strong>Rule 2 — Cash Break-Even Fail</strong></td><td>Combined Days 1–60 avg. (portfolio clock)</td><td><strong><code>&lt;40</code> net paid sales/mo</strong> combined</td><td><strong>NO-GO / REWORK</strong> — Rework ASO, positioning, and pricing assumptions before starting App #3</td></tr>
+            <tr><td><strong>Rule 3 — Single-App Portfolio Go</strong></td><td>App&#x27;s own Days 31–60 steady-state window</td><td><strong><code>≥150</code> net paid sales</strong> AND <strong><code>≥75</code> net Search-attributed units</strong> on ≥1 POC</td><td><strong>GO</strong> — Validates evergreen search demand for a 10–15 app catalog *(240+80=160 avg, 160 w/ 20 Search, and 80 w/ 60 referrals ALL fail Rule 3)*</td></tr>
+            <tr><td><strong>Rule 4 — Combined Conditional Go</strong></td><td>Both apps&#x27; Days 31–60 steady-state windows</td><td><strong><code>≥150</code> net paid sales combined</strong> (e.g., 80 + 80) AND <strong><code>≥75</code> net Search-attributed units combined</strong></td><td><strong>CONDITIONAL GO</strong> — Run one 30-day ASO/conversion pass on the higher-Search app before starting App #3</td></tr>
+            <tr><td><strong>Rule 5 — Middle-Zone Funnel Diagnostics</strong></td><td>App&#x27;s own Days 31–60 steady-state window (clearing Rule 2)</td><td>Remaining cases (e.g., 40–149/mo or failing Rules 3–4 Search gate)</td><td><strong><code>&lt;5,000</code> search impressions/mo</strong> → ASO/locales · <strong><code>&lt;3%</code> imp→page</strong> → icon/title/screenshots 1–3 · <strong><code>&lt;2%</code> page→buy</strong> → test Free + <code>$0.99</code> unlock on Release #3</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="assets" aria-labelledby="assets-heading">
+        <h2 id="assets-heading">Studio asset register</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Asset</th>
+                <th>Identifier</th>
+                <th>Status &amp; License</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>GitHub Org &amp; Profile</strong></td><td><a href="https://github.com/nilnag">github.com/nilnag</a> / <code>nilnag/.github</code></td><td>Public org &middot; <code>CC BY-NC-ND 4.0</code> + reserved trademarks</td></tr>
+              <tr><td><strong>Public Website</strong></td><td><a href="https://nilnag.github.io/">nilnag.github.io</a> (<code>nilnag/nilnag.github.io</code>)</td><td>Public Pages snapshots &middot; <code>CC BY-NC-ND 4.0</code> + reserved trademarks</td></tr>
+              <tr><td><strong>POC #1 &mdash; Shrinkroll</strong></td><td><a href="https://github.com/nilnag/shrinkroll">nilnag/shrinkroll</a></td><td>Early scaffold &middot; <code>AGPL-3.0</code> app source + brand carve-outs</td></tr>
+              <tr><td><strong>POC #2 &mdash; Glovebook</strong></td><td><a href="https://github.com/nilnag/glovebook">nilnag/glovebook</a></td><td>Early scaffold &middot; <code>AGPL-3.0</code> app source + brand carve-outs</td></tr>
+              <tr><td><strong>Support Contact</strong></td><td><a href="mailto:nilnag@stevenhay.com">nilnag@stevenhay.com</a></td><td>Public non-GitHub support alias</td></tr>
+              <tr><td><strong>Custom Domain</strong></td><td>None registered ($0.00/yr)</td><td>Deferred under <strong>WT-04</strong></td></tr>
+              <tr><td><strong>Apple Developer Membership</strong></td><td>Personal account (shared)</td><td>Shared with unrelated personal projects until <strong>WT-01</strong>; business share tracked privately</td></tr>
+              <tr><td><strong>Trademarks</strong></td><td>Nil Nag, Shrinkroll, Glovebook</td><td>Unregistered; USPTO Trademark Search scheduled before POC #1 submission</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Nil Nag &middot; App code: AGPL-3.0 &middot; Site &amp; brand art: CC BY-NC-ND 4.0 &middot; Trademarks reserved &middot; Zero cookies.</p>
+      <div class="footer-links">
+        <a href="https://github.com/nilnag">GitHub</a>
+        <a href="principles.html">Principles</a>
+        <a href="feed.xml">RSS / Atom</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

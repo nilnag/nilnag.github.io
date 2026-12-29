@@ -1,0 +1,21 @@
+account,type,normal_side,role,schedule_c_2026_line,part_v_label,description
+Assets:Cash:Operating,Asset,debit,cash,N/A,,Dedicated studio operating cash (bank or held cash balance)
+Assets:Receivables:AppStore,Asset,debit,receivable,N/A,,Earned App Store proceeds not yet settled in cash by Apple
+Assets:Prepaid:PlatformAndSoftware,Asset,debit,prepaid,N/A,,Prepaid allocated annual platform or software fees awaiting monthly amortization
+Liabilities:DeferredRevenue,Liability,credit,deferred_revenue,N/A,,Advance receipts not yet earned (none expected for paid-upfront tools)
+Equity:OwnerContribution,Equity,credit,owner_contribution,N/A,,Founder cash contributed to cover studio startup costs
+Equity:OwnerDraw,Equity,debit,owner_draw,N/A,,Founder withdrawals of studio surplus (not a Schedule C expense)
+Income:Sales:Shrinkroll,Income,credit,app_sales,Line 1 - Gross receipts or sales,,Shrinkroll gross paid-upfront App Store sales
+Income:Sales:Glovebook,Income,credit,app_sales,Line 1 - Gross receipts or sales,,Glovebook gross paid-upfront App Store sales
+Income:Sales:Other,Income,credit,app_sales,Line 1 - Gross receipts or sales,,Future Nil Nag app gross sales
+Income:Refunds:Shrinkroll,Income,debit,app_refunds,Line 2 - Returns and allowances,,Shrinkroll refunded App Store sales (contra-revenue)
+Income:Refunds:Glovebook,Income,debit,app_refunds,Line 2 - Returns and allowances,,Glovebook refunded App Store sales (contra-revenue)
+Expenses:StoreFees:AppleCommission,Expense,debit,store_commission,Line 10 - Commissions and fees,,Apple App Store 15% Small Business Program commission (or 30% standard)
+Expenses:StoreFees:StoreTaxes,Expense,debit,store_taxes,Line 23 - Taxes and licenses,,"Store-level non-income VAT/GST or sales-tax adjustments (confirm with CPA)"
+Expenses:StoreFees:FXVariance,Expense,debit,fx_variance,Line 27b - Other expenses (Part V),Foreign exchange variance (confirm with CPA),"Foreign exchange settlement variance (separated from taxes; confirm with CPA)"
+Expenses:Platform:AppleDeveloper,Expense,debit,shared_platform,Line 27b - Other expenses (Part V),Apple Developer Program (allocated business share),Allocated business share of Apple Developer Program ($99/yr)
+Expenses:Software:AISubscriptions,Expense,debit,shared_ai,Line 27b - Other expenses (Part V),AI coding subscriptions (allocated business share),Allocated business share of flat AI coding subscriptions
+Expenses:Software:ToolsAndDomains,Expense,debit,operating_expense,Line 27b - Other expenses (Part V),Dedicated domains and dev tools,"Dedicated domains, email, and other business-only tools"
+Expenses:Infrastructure:Servers,Expense,debit,forbidden_zero_servers,Line 27b - Other expenses (Part V),Developer-hosted servers (Target $0),Developer-hosted backend servers (must remain $0.00 under Principle P-04)
+Expenses:Marketing:PaidAds,Expense,debit,forbidden_zero_ads,Line 8 - Advertising,,Paid user-acquisition ads (must remain $0.00 under Principle P-02)
+Expenses:LegalAndAdmin:FilingAndCompliance,Expense,debit,operating_expense,Line 17 - Legal and professional services,,"LLC/state filings, trademark filings, CPA, or legal review fees"

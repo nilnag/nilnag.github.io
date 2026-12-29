@@ -1,0 +1,9 @@
+tx_id,date,period,app_slug,units,allocation_id,description,account,debit,credit,cash_flow_category,evidence_ref
+TX-2026-0001,2026-12-29,2026-Q4,studio,0,,Opening studio baseline (pre-launch; no sales or cash contributed yet),Assets:Cash:Operating,0.00,0.00,financing,https://nilnag.github.io/principles.html
+TX-2026-0001,2026-12-29,2026-Q4,studio,0,,Opening studio baseline (pre-launch; no sales or cash contributed yet),Equity:OwnerContribution,0.00,0.00,financing,https://nilnag.github.io/principles.html
+TX-2026-0002,2026-12-29,2026-Q4,studio,0,ALLOC-2026-APPLE-DEV,Founder-paid Apple Developer Program allocated annual share (Dec 2026 - Nov 2027),Assets:Prepaid:PlatformAndSoftware,29.70,0.00,non_cash,https://nilnag.github.io/finances.html
+TX-2026-0002,2026-12-29,2026-Q4,studio,0,,Founder-paid Apple Developer Program allocated annual share (Dec 2026 - Nov 2027),Equity:OwnerContribution,0.00,29.70,non_cash,https://nilnag.github.io/finances.html
+TX-2026-0003,2026-12-29,2026-Q4,studio,0,ALLOC-2026-APPLE-DEV,Monthly amortization of Apple Developer Program business share (Dec 2026),Expenses:Platform:AppleDeveloper,2.48,0.00,non_cash,https://nilnag.github.io/finances.html
+TX-2026-0003,2026-12-29,2026-Q4,studio,0,ALLOC-2026-APPLE-DEV,Monthly amortization of Apple Developer Program business share (Dec 2026),Assets:Prepaid:PlatformAndSoftware,0.00,2.48,non_cash,https://nilnag.github.io/finances.html
+TX-2026-0004,2026-12-29,2026-Q4,studio,0,ALLOC-2026-AI-SUBS,Founder-paid AI coding subscriptions allocated business share (Dec 2026),Expenses:Software:AISubscriptions,132.00,0.00,non_cash,https://nilnag.github.io/finances.html
+TX-2026-0004,2026-12-29,2026-Q4,studio,0,,Founder-paid AI coding subscriptions allocated business share (Dec 2026),Equity:OwnerContribution,0.00,132.00,non_cash,https://nilnag.github.io/finances.html

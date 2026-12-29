@@ -1,0 +1,3 @@
+allocation_id,period,service_start_month,item,billing_cycle,expense_role,allocation_method,monthly_amortized_usd,period_cash_deductible_usd,status,notes
+ALLOC-2026-APPLE-DEV,2026-Q4,2026-12,Apple Developer Program,annual,shared_platform,active_project_share,2.48,29.70,active,Active business share starting Dec 2026 (Apple standard rate is $99/yr; personal denominators kept private)
+ALLOC-2026-AI-SUBS,2026-Q4,2026-12,AI Coding Subscriptions,monthly,shared_ai,monthly_active_hours_share,132.00,132.00,active,Active business share for Dec 2026 (personal totals and subscription counts kept private)
