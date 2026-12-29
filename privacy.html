@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Standard — Nil Nag</title>
+  <meta name="description" content="Nil Nag apps collect zero data by default, contain no ads or tracking SDKs, and keep all user files on your device. This website uses zero cookies or analytics.">
+  <link rel="canonical" href="https://nilnag.github.io/privacy.html">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nil Nag">
+  <meta property="og:url" content="https://nilnag.github.io/privacy.html">
+  <meta property="og:title" content="Privacy Standard — Nil Nag">
+  <meta property="og:description" content="Zero custom telemetry, zero ads, zero third-party SDKs, and Data Not Collected by default across Nil Nag apps and website.">
+  <meta property="og:image" content="https://nilnag.github.io/og-image.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Nil Nag — Honest $0.99 mobile apps. Zero nags, zero ads, zero tracking.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Standard — Nil Nag">
+  <meta name="twitter:description" content="Zero custom telemetry, zero ads, zero third-party SDKs, and Data Not Collected by default.">
+  <meta name="twitter:image" content="https://nilnag.github.io/og-image.png">
+  <meta name="twitter:image:alt" content="Nil Nag — Honest $0.99 mobile apps. Zero nags, zero ads, zero tracking.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img src="icon.png" width="30" height="30" alt="">
+        <span>Nil Nag</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="mission.html">Mission</a>
+        <a href="recommended.html">Recommended</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Privacy standard</h1>
+      <p class="lead">Effective December 29, 2026. The short version: Nil Nag apps do not collect, transmit, store, or sell your personal data. Everything stays on your device (or in your own personal iCloud if you turn sync on).</p>
+
+      <h2>What our apps collect</h2>
+      <ul class="clean-list">
+        <li><strong>Default standard:</strong> Zero custom telemetry, zero analytics, zero crash-reporting SDKs, zero ad networks, and zero accounts. Each default app ships with a <code>PrivacyInfo.xcprivacy</code> manifest matching App Store <strong>Data Not Collected</strong>.</li>
+        <li><strong>Platform-level diagnostics:</strong> We rely strictly on the operating system's built-in opt-in diagnostics (Apple App Store Crash Logs &amp; Diagnostics, or Google Play Vitals on Android). You control those settings directly in your device Settings.</li>
+        <li><strong>Hard ceiling for future complex apps:</strong> Our first preference is a manual "Export Redacted Diagnostic Report" button you can inspect before sending. If a complex app ever offers automated bug diagnostics beyond OS defaults, it will be strictly <strong>opt-in</strong> (off at install), limited to bug fixes only, never shared with third parties, re-confirmed once every 12 months, and permanently purged within <strong>90 days (3 months)</strong>.</li>
+      </ul>
+
+      <h2>Your files, photos, and logs</h2>
+      <p>Nil Nag runs zero developer-hosted cloud servers. Photos, videos, PDFs, vehicle maintenance records, and receipts stay strictly on your device—or inside your own private Apple iCloud container if an app offers optional iCloud sync. Deleting an app removes its local sandbox data on that device, but does not erase data you chose to sync to your personal Apple iCloud account or compressed photos and videos already saved into Apple Photos (remove those directly in iCloud Settings or Apple Photos if desired). Items deleted through our photo cleaner move safely to iOS's 30-day Recently Deleted album.</p>
+
+      <h2>This website (nilnag.github.io)</h2>
+      <p>This static website sets <strong>zero cookies</strong>, loads <strong>zero external fonts or scripts</strong>, embeds <strong>zero analytics</strong>, and uses no third-party advertising. It is hosted on GitHub Pages, which processes standard HTTP request logs to deliver pages securely over HTTPS under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's Privacy Statement</a>.</p>
+
+      <h2>Verify it yourself &amp; report privacy issues</h2>
+      <p>Every Nil Nag app repository on <a href="https://github.com/nilnag">GitHub</a> publishes the complete source code and <code>PrivacyInfo.xcprivacy</code> manifest under AGPL-3.0. Please report security or privacy concerns <strong>privately</strong> via GitHub Private Vulnerability Reporting under the repository's <strong>Security</strong> tab—do not post private data in public issues. See our <a href="support.html">Support page</a> for private and non-GitHub contact details.</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>Nil Nag &middot; App code: AGPL-3.0 &middot; Site &amp; brand art: CC BY-NC-ND 4.0 &middot; Trademarks reserved &middot; Zero cookies.</p>
+      <div class="footer-links">
+        <a href="https://github.com/nilnag">GitHub</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
