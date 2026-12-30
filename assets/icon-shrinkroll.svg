@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Shrinkroll app icon">
+  <style>
+    .tile { fill: #EFE5D8; stroke: #C5B49F; }
+    .rim { stroke: #FFFDF9; stroke-opacity: 0.72; }
+    .cast { fill: #1B1512; fill-opacity: 0.14; }
+    .low-top { fill: #C96821; }
+    .low-left { fill: #A6460A; }
+    .low-right { fill: #783005; }
+    .hi-top { fill: #E89B54; }
+    .hi-arris { stroke: #FAD2A8; stroke-opacity: 0.65; }
+    .hi-left { fill: #C96821; }
+    .hi-right { fill: #8C3B08; }
+    .notch { fill: #0D5E43; }
+    .notch-hi { fill: #53CFA0; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #1B1714; stroke: #332B25; }
+      .rim { stroke: #F4EFE8; stroke-opacity: 0.12; }
+      .cast { fill: #070504; fill-opacity: 0.55; }
+      .notch { fill: #1F7A58; }
+    }
+  </style>
+  <rect class="tile" x="2" y="2" width="60" height="60" rx="14" stroke-width="1.2"/>
+  <rect class="rim" x="3.2" y="3.2" width="57.6" height="57.6" rx="12.8" fill="none" stroke-width="1"/>
+
+  <!-- Contact shadow on clay tile -->
+  <polygon class="cast" points="32,27 51,38 32,50 13,38"/>
+
+  <!-- Lower stepped compression slab (Plane +1) -->
+  <polygon class="low-top" points="32,23 50,33.5 43.5,37.3 37.5,33.8 31.5,37.3 37.5,40.8 32,44 14,33.5"/>
+  <polygon class="low-left" points="14,33.5 32,44 32,48.5 14,38"/>
+  <polygon class="low-right" points="32,44 37.5,40.8 37.5,45.3 32,48.5"/>
+  <polygon class="low-left" points="31.5,37.3 37.5,40.8 37.5,45.3 31.5,41.8"/>
+  <polygon class="low-right" points="43.5,37.3 50,33.5 50,38 43.5,41.8"/>
+
+  <!-- Upper stepped compression slab (Plane +2) -->
+  <polygon class="hi-left" points="14,24.5 32,35 32,39.5 14,29"/>
+  <polygon class="hi-right" points="32,35 37.5,31.8 37.5,36.3 32,39.5"/>
+  <polygon class="hi-right" points="37.5,24.8 31.5,28.3 31.5,32.8 37.5,29.3"/>
+  <polygon class="hi-right" points="43.5,28.3 50,24.5 50,29 43.5,32.8"/>
+  <polygon class="hi-top" points="32,14 50,24.5 43.5,28.3 37.5,24.8 31.5,28.3 37.5,31.8 32,35 14,24.5"/>
+  <polyline class="hi-arris" points="14.6,24.5 32,14.4 49.4,24.5" fill="none" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- Verified corner diamond notch (Onyina Jade) -->
+  <polygon class="notch" points="41.5,31.4 46.5,34.3 41.5,37.2 36.5,34.3"/>
+  <polygon class="notch" points="36.5,34.3 41.5,37.2 41.5,39.8 36.5,36.9"/>
+  <polygon class="notch-hi" points="41.5,31.4 46.5,34.3 41.5,37.2 36.5,34.3" fill-opacity="0.45"/>
+</svg>

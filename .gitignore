@@ -1,0 +1,8 @@
+.DS_Store
+.t3/
+.impeccable/config.local.json
+.impeccable/hook.cache.json
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/reference/
+.impeccable/live/

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Nil Nag Four-Shard Seal">
+  <style>
+    .seat { fill: #7D6955; }
+    .lit { fill: #FFFDF9; }
+    .plat { fill: #C2AE97; }
+    .tc-hi { fill: #A44910; }
+    .tc-lo { fill: #8C3B08; }
+    .bf-lo { fill: #EFE5D8; }
+    .bf-hi { fill: #FFFDF9; }
+    @media (prefers-color-scheme: dark) {
+      .seat { fill: #241F1B; }
+      .lit { fill: #6B5C50; }
+      .plat { fill: #463C35; }
+      .tc-hi { fill: #E89B54; }
+      .tc-lo { fill: #D47D39; }
+      .bf-lo { fill: #DFD1C0; }
+      .bf-hi { fill: #F4EFE8; }
+    }
+  </style>
+  <polygon class="seat" points="14.45,9.50 14.45,2.00 9.55,2.00 2.00,9.55 2.00,14.45 9.50,14.45"/>
+  <polygon class="lit" points="14.45,2.00 9.55,2.00 10.03,3.15 13.30,3.15"/>
+  <polygon class="lit" points="9.55,2.00 2.00,9.55 3.15,10.03 10.03,3.15"/>
+  <polygon class="lit" points="2.00,9.55 2.00,14.45 3.15,13.30 3.15,10.03"/>
+  <polygon class="tc-hi" points="14.45,9.50 13.30,8.35 8.35,13.30 9.50,14.45"/>
+  <polygon class="plat" points="13.30,8.35 13.30,3.15 10.03,3.15 3.15,10.03 3.15,13.30 8.35,13.30"/>
+  <polygon class="seat" points="17.55,9.50 17.55,2.00 22.45,2.00 30.00,9.55 30.00,14.45 22.50,14.45"/>
+  <polygon class="lit" points="17.55,2.00 22.45,2.00 21.97,3.15 18.70,3.15"/>
+  <polygon class="lit" points="17.55,9.50 17.55,2.00 18.70,3.15 18.70,8.35"/>
+  <polygon class="bf-lo" points="17.55,9.50 18.70,8.35 23.65,13.30 22.50,14.45"/>
+  <polygon class="plat" points="18.70,8.35 18.70,3.15 21.97,3.15 28.85,10.03 28.85,13.30 23.65,13.30"/>
+  <polygon class="seat" points="14.45,22.50 14.45,30.00 9.55,30.00 2.00,22.45 2.00,17.55 9.50,17.55"/>
+  <polygon class="lit" points="2.00,22.45 2.00,17.55 3.15,18.70 3.15,21.97"/>
+  <polygon class="lit" points="9.50,17.55 8.35,18.70 3.15,18.70 2.00,17.55"/>
+  <polygon class="tc-lo" points="14.45,22.50 13.30,23.65 8.35,18.70 9.50,17.55"/>
+  <polygon class="plat" points="13.30,23.65 13.30,28.85 10.03,28.85 3.15,21.97 3.15,18.70 8.35,18.70"/>
+  <polygon class="seat" points="17.55,22.50 17.55,30.00 22.45,30.00 30.00,22.45 30.00,17.55 22.50,17.55"/>
+  <polygon class="lit" points="17.55,22.50 17.55,30.00 18.70,28.85 18.70,23.65"/>
+  <polygon class="lit" points="22.50,17.55 23.65,18.70 28.85,18.70 30.00,17.55"/>
+  <polygon class="bf-hi" points="17.55,22.50 18.70,23.65 23.65,18.70 22.50,17.55"/>
+  <polygon class="plat" points="18.70,23.65 18.70,28.85 21.97,28.85 28.85,21.97 28.85,18.70 23.65,18.70"/>
+</svg>

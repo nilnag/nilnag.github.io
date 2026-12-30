@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T17:35:00Z",
+  "title": "Design System: Nil Nag Studio Web",
+  "extensions": {
+    "colorMeta": {
+      "buff-ground": {
+        "role": "neutral",
+        "displayName": "Sun-Baked Buff Ground",
+        "canonical": "#F3EAE0",
+        "tonalRamp": [
+          "#261F19",
+          "#42362C",
+          "#635243",
+          "#87715D",
+          "#AD957F",
+          "#D1BFA9",
+          "#E8DDD0",
+          "#F3EAE0"
+        ]
+      },
+      "buff-slip-slab": {
+        "role": "neutral",
+        "displayName": "Hand-Trimmed Buff Slip Slab",
+        "canonical": "#E8DDD0",
+        "tonalRamp": [
+          "#241D17",
+          "#3F3329",
+          "#5E4D3E",
+          "#826C58",
+          "#A78F78",
+          "#CBB8A2",
+          "#E8DDD0",
+          "#F7F0E8"
+        ]
+      },
+      "buff-kiln-well": {
+        "role": "neutral",
+        "displayName": "Debossed Buff Kiln-Seal Well",
+        "canonical": "#DDD0C0",
+        "tonalRamp": [
+          "#221B15",
+          "#3C3026",
+          "#5A493A",
+          "#7C6652",
+          "#A18870",
+          "#C3AF98",
+          "#DDD0C0",
+          "#F4ECE2"
+        ]
+      },
+      "buff-clay-border": {
+        "role": "neutral",
+        "displayName": "Trimmed Buff Clay Hairline",
+        "canonical": "#CBBBA8",
+        "tonalRamp": [
+          "#211A14",
+          "#3A2E24",
+          "#574637",
+          "#78624E",
+          "#9C836B",
+          "#B7A28C",
+          "#CBBBA8",
+          "#EFE6DC"
+        ]
+      },
+      "charred-earth-ink": {
+        "role": "neutral",
+        "displayName": "Charred-Earth Ink",
+        "canonical": "#1B1512",
+        "tonalRamp": [
+          "#1B1512",
+          "#312722",
+          "#4B3D36",
+          "#68564D",
+          "#887368",
+          "#AC988D",
+          "#D1C2B9",
+          "#F2ECE7"
+        ]
+      },
+      "roasted-umber-muted": {
+        "role": "neutral",
+        "displayName": "Roasted Umber Muted Ink",
+        "canonical": "#544840",
+        "tonalRamp": [
+          "#1E1916",
+          "#382F2A",
+          "#544840",
+          "#716258",
+          "#918075",
+          "#B3A49A",
+          "#D5C9C1",
+          "#F3EEEA"
+        ]
+      },
+      "fired-terracotta": {
+        "role": "primary",
+        "displayName": "Fired Terracotta",
+        "canonical": "#8C3B08",
+        "tonalRamp": [
+          "#2E1202",
+          "#522104",
+          "#6E2D05",
+          "#8C3B08",
+          "#B55518",
+          "#D97B3E",
+          "#ECB084",
+          "#FAE6D6"
+        ]
+      },
+      "fired-terracotta-deep": {
+        "role": "primary",
+        "displayName": "Deep Kiln Terracotta",
+        "canonical": "#6E2D05",
+        "tonalRamp": [
+          "#260E01",
+          "#471C03",
+          "#6E2D05",
+          "#91400E",
+          "#B85B21",
+          "#DA8149",
+          "#EEB58E",
+          "#FBE9DC"
+        ]
+      },
+      "sunlit-kaolin": {
+        "role": "neutral",
+        "displayName": "Sunlit Kaolin Button Ink",
+        "canonical": "#FFF9F2",
+        "tonalRamp": [
+          "#28221C",
+          "#463C32",
+          "#685A4C",
+          "#8C7B6A",
+          "#B2A18F",
+          "#D5C7B7",
+          "#EFE5D9",
+          "#FFF9F2"
+        ]
+      },
+      "onyina-jade-deep": {
+        "role": "secondary",
+        "displayName": "Deep Onyina Jade",
+        "canonical": "#0D5E43",
+        "tonalRamp": [
+          "#05261A",
+          "#08422E",
+          "#0D5E43",
+          "#187D5B",
+          "#2B9F78",
+          "#53CFA0",
+          "#95E5C6",
+          "#E2F8EF"
+        ]
+      },
+      "burnished-kiln-ochre": {
+        "role": "tertiary",
+        "displayName": "Burnished Kiln Ochre",
+        "canonical": "#754300",
+        "tonalRamp": [
+          "#291700",
+          "#4D2B00",
+          "#754300",
+          "#9C5D0A",
+          "#C47D22",
+          "#E3A34F",
+          "#F2CA91",
+          "#FBF0DE"
+        ]
+      },
+      "fired-laterite-red": {
+        "role": "tertiary",
+        "displayName": "Fired Laterite Red",
+        "canonical": "#9C1E19",
+        "tonalRamp": [
+          "#330806",
+          "#5C100D",
+          "#7C1713",
+          "#9C1E19",
+          "#C23B35",
+          "#E26761",
+          "#F2A4A0",
+          "#FCE5E4"
+        ]
+      },
+      "blackware-ground": {
+        "role": "neutral",
+        "displayName": "Smoke-Fired Blackware Ground",
+        "canonical": "#171412",
+        "tonalRamp": [
+          "#171412",
+          "#26211D",
+          "#3B332D",
+          "#544941",
+          "#73655B",
+          "#998A7E",
+          "#C4B7AC",
+          "#EFE9E3"
+        ]
+      },
+      "blackware-slab": {
+        "role": "neutral",
+        "displayName": "Smoke-Fired Blackware Slab",
+        "canonical": "#221D19",
+        "tonalRamp": [
+          "#151210",
+          "#221D19",
+          "#38302A",
+          "#52463E",
+          "#706156",
+          "#968579",
+          "#C1B3A8",
+          "#EEE7E1"
+        ]
+      },
+      "blackware-kiln-well": {
+        "role": "neutral",
+        "displayName": "Pressed Blackware Kiln Well",
+        "canonical": "#110E0D",
+        "tonalRamp": [
+          "#110E0D",
+          "#211C19",
+          "#362E29",
+          "#50443D",
+          "#6E5F55",
+          "#948479",
+          "#BFB2A8",
+          "#EDE6E1"
+        ]
+      },
+      "blackware-clay-border": {
+        "role": "neutral",
+        "displayName": "Blackware Clay Hairline",
+        "canonical": "#2E2722",
+        "tonalRamp": [
+          "#181412",
+          "#2E2722",
+          "#453B34",
+          "#615349",
+          "#806F63",
+          "#A49386",
+          "#CAC0B6",
+          "#F1ECE8"
+        ]
+      },
+      "warm-kaolin-chalk": {
+        "role": "neutral",
+        "displayName": "Warm Kaolin Chalk",
+        "canonical": "#F4EFE8",
+        "tonalRamp": [
+          "#24201C",
+          "#3F3831",
+          "#5E544A",
+          "#817467",
+          "#A6998B",
+          "#C9BEB1",
+          "#E3DCD3",
+          "#F4EFE8"
+        ]
+      },
+      "burnished-ash-muted": {
+        "role": "neutral",
+        "displayName": "Burnished Ash Muted Ink",
+        "canonical": "#B5AAA0",
+        "tonalRamp": [
+          "#221E1B",
+          "#3B3530",
+          "#585049",
+          "#786E65",
+          "#988D83",
+          "#B5AAA0",
+          "#D4CCC4",
+          "#F2EFEA"
+        ]
+      },
+      "kiln-terracotta-ochre": {
+        "role": "primary",
+        "displayName": "Kiln Terracotta-Ochre",
+        "canonical": "#E89B54",
+        "tonalRamp": [
+          "#301A07",
+          "#59300D",
+          "#854916",
+          "#B36624",
+          "#D4823B",
+          "#E89B54",
+          "#F3C191",
+          "#FCECDD"
+        ]
+      },
+      "kiln-terracotta-bright": {
+        "role": "primary",
+        "displayName": "Bright Kiln Terracotta",
+        "canonical": "#F2AE6F",
+        "tonalRamp": [
+          "#331C08",
+          "#5E3410",
+          "#8C4F1B",
+          "#BA6E2C",
+          "#DA8D48",
+          "#F2AE6F",
+          "#F7CCA3",
+          "#FDF0E3"
+        ]
+      },
+      "onyina-jade-bright": {
+        "role": "secondary",
+        "displayName": "Onyina Jade",
+        "canonical": "#53CFA0",
+        "tonalRamp": [
+          "#06291C",
+          "#0B4A34",
+          "#126E4E",
+          "#1F946B",
+          "#35B386",
+          "#53CFA0",
+          "#95E5C6",
+          "#E3F8F0"
+        ]
+      },
+      "kiln-gold-caution": {
+        "role": "tertiary",
+        "displayName": "Kiln Gold Caution",
+        "canonical": "#F0BC54",
+        "tonalRamp": [
+          "#2E2005",
+          "#573D0A",
+          "#825C11",
+          "#B07F1E",
+          "#D49E35",
+          "#F0BC54",
+          "#F6D693",
+          "#FDF3DD"
+        ]
+      },
+      "ember-coral-danger": {
+        "role": "tertiary",
+        "displayName": "Ember Coral Danger",
+        "canonical": "#FF857D",
+        "tonalRamp": [
+          "#360D0A",
+          "#631814",
+          "#912620",
+          "#BF3B34",
+          "#E35D56",
+          "#FF857D",
+          "#FFB4AF",
+          "#FFE8E6"
+        ]
+      },
+      "hc-paper-white": {
+        "role": "neutral",
+        "displayName": "High-Contrast Paper White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#242220",
+          "#423E3B",
+          "#635E5A",
+          "#87817C",
+          "#ADA7A1",
+          "#D2CEC9",
+          "#ECE9E6",
+          "#FFFFFF"
+        ]
+      },
+      "hc-buff-surface": {
+        "role": "neutral",
+        "displayName": "High-Contrast Buff Surface",
+        "canonical": "#F6F1EB",
+        "tonalRamp": [
+          "#26211C",
+          "#443B32",
+          "#65584C",
+          "#8A7969",
+          "#B09E8E",
+          "#D4C6B8",
+          "#EAE1D7",
+          "#F6F1EB"
+        ]
+      },
+      "hc-charred-ink": {
+        "role": "neutral",
+        "displayName": "High-Contrast Charred Ink",
+        "canonical": "#0A0706",
+        "tonalRamp": [
+          "#0A0706",
+          "#241C19",
+          "#40332E",
+          "#5F4D46",
+          "#826B62",
+          "#A7928A",
+          "#CEC0BA",
+          "#F2ECEA"
+        ]
+      },
+      "hc-umber-border-muted": {
+        "role": "neutral",
+        "displayName": "High-Contrast Umber Muted & Border",
+        "canonical": "#3A302A",
+        "tonalRamp": [
+          "#1B1613",
+          "#3A302A",
+          "#574940",
+          "#766459",
+          "#978478",
+          "#B9A89E",
+          "#DAD0C9",
+          "#F4F0ED"
+        ]
+      },
+      "hc-terracotta": {
+        "role": "primary",
+        "displayName": "High-Contrast Light Terracotta",
+        "canonical": "#6B2800",
+        "tonalRamp": [
+          "#290F00",
+          "#4D1C00",
+          "#6B2800",
+          "#943D08",
+          "#BD581B",
+          "#DF7E43",
+          "#F0B28B",
+          "#FCE8DC"
+        ]
+      },
+      "hc-terracotta-deep": {
+        "role": "primary",
+        "displayName": "High-Contrast Deep Terracotta Hover",
+        "canonical": "#4D1C00",
+        "tonalRamp": [
+          "#210C00",
+          "#4D1C00",
+          "#6E2B04",
+          "#96400E",
+          "#BE5C22",
+          "#DF824B",
+          "#F1B591",
+          "#FCEAE0"
+        ]
+      },
+      "hc-jade-deep": {
+        "role": "secondary",
+        "displayName": "High-Contrast Deep Jade",
+        "canonical": "#064A33",
+        "tonalRamp": [
+          "#032418",
+          "#064A33",
+          "#0D694A",
+          "#198A64",
+          "#2EAD82",
+          "#59CFA7",
+          "#9BE6CC",
+          "#E4F9F1"
+        ]
+      },
+      "hc-ochre-caution": {
+        "role": "tertiary",
+        "displayName": "High-Contrast Ochre Caution",
+        "canonical": "#593100",
+        "tonalRamp": [
+          "#241300",
+          "#422400",
+          "#593100",
+          "#824B06",
+          "#AC6916",
+          "#D18F3D",
+          "#ECC188",
+          "#FAF0DF"
+        ]
+      },
+      "hc-laterite-danger": {
+        "role": "tertiary",
+        "displayName": "High-Contrast Laterite Danger",
+        "canonical": "#7A100C",
+        "tonalRamp": [
+          "#2E0604",
+          "#540B08",
+          "#7A100C",
+          "#A3231E",
+          "#C9433E",
+          "#E5706B",
+          "#F3AAA7",
+          "#FCE7E6"
+        ]
+      },
+      "hc-obsidian-ground": {
+        "role": "neutral",
+        "displayName": "High-Contrast Obsidian Ground",
+        "canonical": "#080706",
+        "tonalRamp": [
+          "#080706",
+          "#1F1C19",
+          "#38332E",
+          "#544D46",
+          "#756B62",
+          "#9B9086",
+          "#C6BEB6",
+          "#EFECE9"
+        ]
+      },
+      "hc-obsidian-surface": {
+        "role": "neutral",
+        "displayName": "High-Contrast Obsidian Surface",
+        "canonical": "#12100E",
+        "tonalRamp": [
+          "#12100E",
+          "#26221E",
+          "#3E3731",
+          "#5A5047",
+          "#7A6E63",
+          "#A09387",
+          "#C9C0B8",
+          "#F0ECE9"
+        ]
+      },
+      "hc-ash-muted": {
+        "role": "neutral",
+        "displayName": "High-Contrast Ash Muted Ink",
+        "canonical": "#D8CFC7",
+        "tonalRamp": [
+          "#231F1C",
+          "#3E3833",
+          "#5C534C",
+          "#7D7268",
+          "#A09489",
+          "#C0B5AC",
+          "#D8CFC7",
+          "#F4F1EE"
+        ]
+      },
+      "hc-terracotta-bright": {
+        "role": "primary",
+        "displayName": "High-Contrast Dark Terracotta",
+        "canonical": "#FFB673",
+        "tonalRamp": [
+          "#331D08",
+          "#5E3610",
+          "#8C521B",
+          "#BC712B",
+          "#E39349",
+          "#FFB673",
+          "#FFD1A6",
+          "#FFF1E3"
+        ]
+      },
+      "hc-terracotta-glow": {
+        "role": "primary",
+        "displayName": "High-Contrast Dark Terracotta Hover",
+        "canonical": "#FFC996",
+        "tonalRamp": [
+          "#331F0C",
+          "#5E3A17",
+          "#8C5725",
+          "#BC7838",
+          "#E39C59",
+          "#F7B679",
+          "#FFC996",
+          "#FFF3E8"
+        ]
+      },
+      "hc-jade-bright": {
+        "role": "secondary",
+        "displayName": "High-Contrast Bright Jade",
+        "canonical": "#6EEBB8",
+        "tonalRamp": [
+          "#06291B",
+          "#0C4D33",
+          "#15734E",
+          "#239C6D",
+          "#3EC48F",
+          "#6EEBB8",
+          "#A7F4D4",
+          "#E8FCF4"
+        ]
+      },
+      "hc-gold-caution": {
+        "role": "tertiary",
+        "displayName": "High-Contrast Gold Caution",
+        "canonical": "#FFD170",
+        "tonalRamp": [
+          "#302205",
+          "#59400B",
+          "#876113",
+          "#B88621",
+          "#E0AA3E",
+          "#FFD170",
+          "#FFE2A3",
+          "#FFF6E3"
+        ]
+      },
+      "hc-coral-danger": {
+        "role": "tertiary",
+        "displayName": "High-Contrast Coral Danger",
+        "canonical": "#FFA39E",
+        "tonalRamp": [
+          "#360E0C",
+          "#631B17",
+          "#912B25",
+          "#C2423B",
+          "#E86B64",
+          "#FFA39E",
+          "#FFC6C2",
+          "#FFEDEC"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display (H1)",
+        "purpose": "Top-level studio commitment and page hero headlines."
+      },
+      "headline": {
+        "displayName": "Section Headline (H2)",
+        "purpose": "Primary section divisions across Persuade and Read surfaces."
+      },
+      "title": {
+        "displayName": "Card & Entry Title (H3)",
+        "purpose": "App slab titles (Shrinkroll, Glovebook) and User Letter primary headings."
+      },
+      "subhead": {
+        "displayName": "Subhead (H4)",
+        "purpose": "Nested subsections within long-form User Letters."
+      },
+      "lead": {
+        "displayName": "Opening Lead",
+        "purpose": "Calm plain-language framing paragraph beneath page H1."
+      },
+      "body": {
+        "displayName": "Body Prose",
+        "purpose": "60-68ch plain-language prose, pledge items, FAQs, and disclosures."
+      },
+      "label": {
+        "displayName": "Tabular Control & Seal Label",
+        "purpose": "Buttons, debossed kiln-seal stamps, status tags, and aligned numerical data."
+      },
+      "code": {
+        "displayName": "Inline Code & Identifiers",
+        "purpose": "Literal file paths, accounting roles, and Apple privacy manifest identifiers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "slab-elevation-light",
+        "value": "inset 0 1px 0 rgba(255, 250, 242, 0.78), 0 2px 5px rgba(27, 21, 18, 0.08), 0 8px 18px -6px rgba(42, 28, 18, 0.14)",
+        "purpose": "Plane +1 raised wet-slip clay slab under 135-degree top-left daylight."
+      },
+      {
+        "name": "slab-elevation-dark",
+        "value": "inset 0 1px 0 rgba(244, 239, 232, 0.08), 0 2px 5px rgba(27, 21, 18, 0.08), 0 8px 18px -6px rgba(7, 5, 4, 0.65)",
+        "purpose": "Plane +1 raised smoke-fired blackware slab in Dark Mode."
+      },
+      {
+        "name": "kiln-seal-deboss-light",
+        "value": "inset 1px 1px 2px rgba(42, 28, 18, 0.20), 0 1px 0 rgba(255, 250, 242, 0.68)",
+        "purpose": "Plane -1 inverted 135-degree pressed proof stamp in Warm Buff Slip Light Mode."
+      },
+      {
+        "name": "kiln-seal-deboss-dark",
+        "value": "inset 1px 1px 2px rgba(5, 4, 3, 0.78), 0 1px 0 rgba(244, 239, 232, 0.06)",
+        "purpose": "Plane -1 inverted 135-degree pressed proof stamp in Smoke-Fired Blackware Dark Mode."
+      },
+      {
+        "name": "button-elevation",
+        "value": "inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 2px 6px -1px rgba(42, 28, 18, 0.14)",
+        "purpose": "Tactile top arris highlight and tight contact crease on primary Terracotta CTAs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-kiln-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Exponential ease-out curve on button hover/active color and shadow transitions."
+      },
+      {
+        "name": "duration-control",
+        "value": "180ms",
+        "purpose": "Crisp tactile response time for interactive buttons (disabled under prefers-reduced-motion)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "hero-relief",
+        "value": "860px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Terracotta Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary Plane +1 kiln-fired Terracotta CTA button with 44px touch target.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#apps\">Explore our apps</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 20px; border-radius: 8px; background-color: var(--btn-primary-bg, #8C3B08); color: var(--btn-primary-fg, #FFF9F2); font-family: var(--font-body, 'Work Sans', sans-serif); font-weight: 600; font-size: 0.96rem; text-decoration: none; border: 1px solid var(--btn-primary-bg, #8C3B08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.18), 0 2px 6px -1px rgba(42,28,18,0.14); transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-primary:hover { background-color: var(--accent-hover, #6E2D05); border-color: var(--accent-hover, #6E2D05); } .ds-btn-primary:active { transform: translateY(0.5px); } .ds-btn-primary:focus-visible { outline: 2.5px solid var(--accent-primary, #8C3B08); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Clay Outline Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary Plane +1 hand-trimmed slip outline CTA routing visitors to 12 verified free, open, and fair peers.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#peers\">Browse 12 fair peers</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 20px; border-radius: 8px; background-color: var(--bg-surface, #E8DDD0); color: var(--fg-ink, #1B1512); font-family: var(--font-body, 'Work Sans', sans-serif); font-weight: 600; font-size: 0.96rem; text-decoration: none; border: 1px solid var(--clay-border, #CBBBA8); box-shadow: inset 0 1px 0 rgba(255,250,242,0.78), 0 2px 5px -1px rgba(42,28,18,0.14); transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-secondary:hover { background-color: var(--bg-well, #DDD0C0); border-color: var(--accent-primary, #8C3B08); } .ds-btn-secondary:active { transform: translateY(0.5px); } .ds-btn-secondary:focus-visible { outline: 2.5px solid var(--accent-primary, #8C3B08); outline-offset: 3px; }"
+    },
+    {
+      "name": "Debossed Kiln-Seal Proof Stamp",
+      "kind": "chip",
+      "refersTo": "kiln-seal",
+      "description": "Signature Plane -1 non-interactive factual proof stamp with inverted 135-degree inner shadow.",
+      "html": "<span class=\"ds-kiln-seal\"><svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M8 2.4L13.4 5.3L8 8.2L2.6 5.3L8 2.4Z\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linejoin=\"round\"/><path d=\"M2.6 8.1L8 11L13.4 8.1M2.6 10.8L8 13.7L13.4 10.8\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><span>AGPL-3.0 source</span></span>",
+      "css": ".ds-kiln-seal { display: inline-flex; align-items: center; gap: 9px; padding: 9px 14px; background-color: var(--bg-well, #DDD0C0); border: 1px solid var(--clay-border, #CBBBA8); border-radius: 8px; color: var(--fg-ink, #1B1512); font-family: var(--font-body, 'Work Sans', sans-serif); font-size: 0.9rem; font-weight: 500; font-variant-numeric: tabular-nums; box-shadow: inset 1px 1px 2px rgba(42,28,18,0.20), 0 1px 0 rgba(255,250,242,0.68); } .ds-kiln-seal svg { color: var(--fg-muted, #544840); flex-shrink: 0; }"
+    },
+    {
+      "name": "Verified Jade Status Seal",
+      "kind": "chip",
+      "refersTo": "kiln-seal-jade",
+      "description": "Compact Onyina Jade Plane -1 QA readiness stamp inside app slabs.",
+      "html": "<span class=\"ds-kiln-seal-jade\">Ready for TestFlight QA</span>",
+      "css": ".ds-kiln-seal-jade { display: inline-flex; align-items: center; padding: 5px 10px; background-color: var(--bg-well, #DDD0C0); border: 1px solid var(--clay-border, #CBBBA8); border-radius: 6px; color: var(--semantic-safe, #0D5E43); font-family: var(--font-body, 'Work Sans', sans-serif); font-size: 0.82rem; font-weight: 600; font-variant-numeric: tabular-nums; box-shadow: inset 1px 1px 2px rgba(42,28,18,0.20), 0 1px 0 rgba(255,250,242,0.68); }"
+    },
+    {
+      "name": "Raised App Clay Slab",
+      "kind": "card",
+      "refersTo": "clay-slab",
+      "description": "Plane +1 hand-trimmed clay card presenting an app icon, description, QA seal, and repository links without nested boxes.",
+      "html": "<article class=\"ds-clay-slab\"><div class=\"ds-slab-head\"><svg class=\"ds-slab-icon\" viewBox=\"0 0 64 64\" width=\"56\" height=\"56\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"#EFE5D8\" stroke=\"#C5B49F\" stroke-width=\"1.2\"/><polygon points=\"32,23 50,33.5 32,44 14,33.5\" fill=\"#C96821\"/><polygon points=\"32,14 50,24.5 32,35 14,24.5\" fill=\"#E89B54\"/><polygon points=\"41.5,31.4 46.5,34.3 41.5,37.2 36.5,34.3\" fill=\"#0D5E43\"/></svg><div><h3 class=\"ds-slab-title\">Shrinkroll</h3><p class=\"ds-slab-sub\">Photo &amp; video compressor + cleaner</p></div></div><p class=\"ds-slab-desc\">Shrink oversized 4K videos on-device and verify saved copies before moving originals to Recently Deleted.</p><div class=\"ds-slab-meta\"><span class=\"ds-slab-seal\">Ready for TestFlight QA</span><span class=\"ds-slab-plat\">$0.99 upfront &middot; iOS 17+ / iPadOS 17+</span></div><div class=\"ds-slab-links\"><a href=\"#project\">Project page</a><a href=\"#source\">GitHub source</a></div></article>",
+      "css": ".ds-clay-slab { max-width: 420px; padding: 22px 24px; background-color: var(--bg-surface, #E8DDD0); border: 1px solid var(--clay-border, #CBBBA8); border-radius: 10px; box-shadow: inset 0 1px 0 rgba(255,250,242,0.78), 0 2px 5px rgba(27,21,18,0.08), 0 8px 18px -6px rgba(42,28,18,0.14); font-family: var(--font-body, 'Work Sans', sans-serif); color: var(--fg-ink, #1B1512); } .ds-slab-head { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; } .ds-slab-icon { flex-shrink: 0; border-radius: 13px; } .ds-slab-title { margin: 0 0 2px; font-family: var(--font-display, 'Epilogue', sans-serif); font-size: 1.38rem; font-weight: 700; letter-spacing: -0.015em; } .ds-slab-sub { margin: 0; font-size: 0.9rem; color: var(--fg-muted, #544840); } .ds-slab-desc { margin: 0 0 16px; font-size: 0.95rem; line-height: 1.58; color: var(--fg-muted, #544840); } .ds-slab-meta { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding-top: 12px; border-top: 1px solid var(--clay-border, #CBBBA8); font-variant-numeric: tabular-nums; } .ds-slab-seal { padding: 4px 9px; border-radius: 6px; background: var(--bg-well, #DDD0C0); border: 1px solid var(--clay-border, #CBBBA8); color: var(--semantic-safe, #0D5E43); font-size: 0.8rem; font-weight: 600; } .ds-slab-plat { font-size: 0.84rem; color: var(--fg-muted, #544840); } .ds-slab-links { display: flex; gap: 18px; margin-top: 6px; } .ds-slab-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-primary, #8C3B08); font-weight: 600; font-size: 0.92rem; text-underline-offset: 3px; } .ds-slab-links a:hover { color: var(--accent-hover, #6E2D05); } .ds-slab-links a:active { opacity: 0.85; } .ds-slab-links a:focus-visible { outline: 2.5px solid var(--accent-primary, #8C3B08); outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Studio Header & Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Shared studio header with tileless 32px chamfered-octagon Four-Shard Seal mark, Epilogue wordmark, and 44px navigation links.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-brand\" href=\"#home\"><svg viewBox=\"0 0 16 16\" width=\"32\" height=\"32\" aria-hidden=\"true\"><path d=\"M7.10 4.65L7.10 1.15L4.85 1.15L1.15 4.85L1.15 7.10L4.65 7.10ZM7.10 11.35L7.10 14.85L4.85 14.85L1.15 11.15L1.15 8.90L4.65 8.90Z\" fill=\"#8C3B08\"/><path d=\"M8.90 4.65L8.90 1.15L11.15 1.15L14.85 4.85L14.85 7.10L11.35 7.10ZM8.90 11.35L8.90 14.85L11.15 14.85L14.85 11.15L14.85 8.90L11.35 8.90Z\" fill=\"#7D6955\"/></svg><span>Nil&nbsp;Nag</span></a><nav class=\"ds-nav\" aria-label=\"Primary\"><a href=\"#home\" aria-current=\"page\">Home</a><a href=\"#mission\">Mission</a><a href=\"#peers\">Recommended</a><a href=\"#finances\">Finances</a></nav></header>",
+      "css": ".ds-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; padding-bottom: 16px; border-bottom: 1px solid var(--clay-border, #CBBBA8); font-family: var(--font-body, 'Work Sans', sans-serif); } .ds-brand { display: inline-flex; align-items: center; gap: 11px; min-height: 44px; color: var(--fg-ink, #1B1512); text-decoration: none; font-family: var(--font-display, 'Epilogue', sans-serif); font-weight: 700; font-size: 1.28rem; letter-spacing: -0.025em; } .ds-nav { display: flex; flex-wrap: wrap; gap: 4px 14px; } .ds-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 4px; color: var(--fg-muted, #544840); text-decoration: none; font-size: 0.94rem; font-weight: 500; text-underline-offset: 6px; } .ds-nav a:hover, .ds-nav a[aria-current='page'] { color: var(--fg-ink, #1B1512); text-decoration: underline; text-decoration-color: var(--accent-primary, #8C3B08); text-decoration-thickness: 2px; } .ds-nav a:active { opacity: 0.85; } .ds-brand:focus-visible, .ds-nav a:focus-visible { outline: 2.5px solid var(--accent-primary, #8C3B08); outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Double-Entry Ledger Table",
+      "kind": "custom",
+      "refersTo": "ledger-table-wrap",
+      "description": "Accessible grain-free Read-surface financial table container with debossed headers and tabular numerals.",
+      "html": "<div class=\"ds-table-wrap\" role=\"region\" tabindex=\"0\" aria-label=\"Financial ledger sample\"><table><thead><tr><th scope=\"col\">Account</th><th scope=\"col\">Treatment</th><th scope=\"col\">Balance</th></tr></thead><tbody><tr><td>Income:Sales:Shrinkroll</td><td>Before store fees</td><td><strong>$0.00</strong></td></tr><tr><td>Expenses:Marketing:PaidAds</td><td>Protected P-02 zero cap</td><td><strong>$0.00</strong></td></tr><tr><td>Accrual Surplus / (Deficit)</td><td>Pre-launch allocated share</td><td><strong>-$134.48</strong></td></tr></tbody></table></div>",
+      "css": ".ds-table-wrap { overflow-x: auto; padding: 6px 12px; border: 1px solid var(--clay-border, #CBBBA8); border-radius: 10px; background-color: var(--bg-surface, #E8DDD0); font-family: var(--font-body, 'Work Sans', sans-serif); color: var(--fg-ink, #1B1512); } .ds-table-wrap:focus-visible { outline: 2.5px solid var(--accent-primary, #8C3B08); outline-offset: 3px; } .ds-table-wrap table { width: 100%; border-collapse: collapse; font-size: 0.92rem; font-variant-numeric: tabular-nums; } .ds-table-wrap th, .ds-table-wrap td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--clay-border, #CBBBA8); } .ds-table-wrap th { background-color: var(--bg-well, #DDD0C0); font-weight: 600; } .ds-table-wrap tr:last-child td { border-bottom: 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Anansi's Shattered Pot — Dual-Firing Clay",
+    "overview": "In the West African story of Anansi and the pot of wisdom, hoarded knowledge scatters into the public commons when the clay vessel shatters. Nil Nag translates that gesture into physical earthenware craft: one iron-bearing river clay body expressed across two honest kiln atmospheres. In daylight oxidation firing, oxygen turns the burnished mineral body into sun-baked buff slip and fired terracotta; in night reduction smudge firing, smothered embers transform the exact same clay body into velvety, dead-matte smoke-fired blackware.\n\nEvery surface feels hand-trimmed, pebble-burnished, and stamped directly with permanent maker seals rather than dressed in ephemeral SaaS marketing chrome. We reject cold blue-gray dark themes, glossy skeuomorphic plastic, neon glow halos, floating glassmorphism blurs, gradient headlines, kicker eyebrows above headings, and three-column SaaS feature-card grids. Tactility comes strictly from subtle pre-baked mineral speckle, fixed 135-degree top-left studio light, single-pixel arris catchlights, and shallow blind-embossed pottery arcs reserved exclusively for the homepage Persuade canvas.\n\nOn Read surfaces—financial ledgers, operating principles, recommended peers, privacy rules, and support answers—ornament steps completely aside so tabular numbers and plain-language facts command full visual quiet.",
+    "keyCharacteristics": [
+      "Dual-firing earthenware unity connecting Warm Sun-Baked Buff Slip (Light Mode) and Smoke-Fired Blackware (Dark Mode) as one physical object.",
+      "Three strict non-nested elevation planes under fixed 135-degree top-left light: Ground (Plane 0), Raised Clay Slab (Plane +1), and Debossed Kiln Seal (Plane -1).",
+      "Self-hosted variable Epilogue headings paired with Work Sans body copy and tabular-numeral data tables, served with zero JavaScript and zero external network requests.",
+      "Embossed Radial Four-Shard Seal studio mark forming a chamfered octagon silhouette around an open diamond kiln core, paired with a dedicated tileless 32px adaptive header mark.",
+      "Full WCAG AA contrast (>= 5.05:1 on planes, >= 4.58:1 across hero relief-arc strokes) in standard modes, flattening cleanly to WCAG AAA (>= 9.19:1) with 1.5px borders under Increase Contrast."
+    ],
+    "rules": [
+      {
+        "name": "The Dual-Firing Mineral Curve Rule",
+        "body": "Every Warm Light neutral plane must preserve a warm iron-bearing channel ordering (Red > Green > Blue) that deepens in terracotta saturation as surfaces step downward from Ground (`#F3EAE0`) to Raised Slab (`#E8DDD0`) to Debossed Well (`#DDD0C0`), preventing cold gray-beige drift.",
+        "section": "colors"
+      },
+      {
+        "name": "The Kiln-Atmosphere Contrast Floor Rule",
+        "body": "Every foreground ink and semantic accent must pass >= 5.0:1 contrast against all three elevation planes (`Ground`, `Slab`, and `Well`) and >= 4.5:1 across hero relief-arc strokes in standard Light and Dark modes, and flatten to >= 9.0:1 WCAG AAA contrast on solid surfaces (`#FFFFFF` / `#F6F1EB` Light; `#080706` / `#12100E` Dark) when `prefers-contrast: more` is active.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Ledger Rule",
+        "body": "Financial data, ledger and comparison tables, KPI values, status badges, app metadata strips, and debossed kiln-seal stamps render with `font-variant-numeric: tabular-nums` so digits align cleanly across rows and counts, while display headings (`h1`–`h4`) and running body prose keep natural proportional numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Non-Interactive Debossed Seal Rule",
+        "body": "Plane `-1` debossed wells (`.kiln-seal`) exist exclusively for immutable factual proof stamps (`$0.99 paid upfront`, `AGPL-3.0 source`, `Data Not Collected`, `Ready for TestFlight QA`) and never wrap clickable links or buttons; interactive surfaces always rise to Plane `+1`.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Zero-Relief Read Surface Rule",
+        "body": "Blind-embossed 7-ring radiating pottery arcs (`relief-buff-arcs.svg` and `relief-blackware-arcs.svg`) layer directly onto full-bleed `body.home-page` anchored `right top` (`620x620px`) exclusively on `index.html` at desktop widths (`min-width: 860px`), vanish below `860px` and under `prefers-contrast: more`, and never render on `Read`-mode pages (`finances.html`, `principles.html`, `recommended.html`, `mission.html`, `privacy.html`, `support.html`).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every surface grounded in the three-plane 135-degree clay hierarchy: Ground (`0`), Raised Slab (`+1`), and non-interactive Debossed Kiln Seal (`-1`).",
+      "Do apply `font-variant-numeric: tabular-nums` to financial data, tables, KPI values, badges, and kiln-seal stamps while leaving display headings and running body prose in proportional numerals.",
+      "Do strip all clay grain, `body.home-page` background arc reliefs, and box shadows while widening borders to `1.5px` inside `@media (prefers-contrast: more)`.",
+      "Do keep `Read` pages (`finances.html`, `principles.html`, `recommended.html`, `mission.html`, `privacy.html`, `support.html`) completely free of `body.home-page` background pottery reliefs.",
+      "Do serve all fonts (`Epilogue`, `Work Sans`) and vector/raster textures strictly from local `./assets/` paths verified with exact letter case on disk, zero JavaScript, and zero external network calls."
+    ],
+    "donts": [
+      "Don't nest a `.clay-slab` or bordered rounded card inside another `.clay-slab`; separate internal groups with spacing and `1px` `--clay-border` hairlines instead.",
+      "Don't place kicker or eyebrow labels above `h1`, `h2`, or `h3` headings anywhere on the site.",
+      "Don't apply `.kiln-seal` debossed styling to links or buttons, or use one-sided left accent bars on rounded containers.",
+      "Don't use Unicode emojis as UI icons, gradient text fills, glossy highlights, or hard neobrutalist offset shadows.",
+      "Don't include `$0.99` pricing or competitor trademarks inside App Store metadata assets (pricing copy belongs on `nilnag.github.io` and GitHub, never in App Store titles, subtitles, keywords, or screenshots)."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "cc884925e00e9517ff119c263494c5fdb0a1630b53a81c2b327d537b43b0e73c"
+  }
+}

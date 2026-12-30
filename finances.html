@@ -7,6 +7,7 @@
   <meta name="description" content="Nil Nag&#x27;s unaudited double-entry financial ledger: per-app net sales, dual cost views (actual allocated vs. theoretical API rates), Balance Sheet, Cash Flow, and public Watchtowers.">
   <link rel="canonical" href="https://nilnag.github.io/finances.html">
   <link rel="alternate" type="application/atom+xml" title="Nil Nag Updates" href="https://nilnag.github.io/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <meta property="og:type" content="website">
@@ -17,21 +18,21 @@
   <meta property="og:image" content="https://nilnag.github.io/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-  <meta property="og:image:alt" content="Nil Nag — Honest $0.99 mobile apps. Zero nags, zero ads, zero tracking.">
+  <meta property="og:image:alt" content="Nil Nag — Honest apps. $0.99. Open source.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Open Finances — Nil Nag">
   <meta name="twitter:description" content="Nil Nag&#x27;s unaudited double-entry financial ledger: per-app net sales, dual cost views (actual allocated vs. theoretical API rates), Balance Sheet, Cash Flow, and public Watchtowers.">
   <meta name="twitter:image" content="https://nilnag.github.io/og-image.png">
-  <meta name="twitter:image:alt" content="Nil Nag — Honest $0.99 mobile apps. Zero nags, zero ads, zero tracking.">
+  <meta name="twitter:image:alt" content="Nil Nag — Honest apps. $0.99. Open source.">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="surface-read">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="site-header">
       <a class="brand" href="index.html">
-        <img src="icon.png" width="30" height="30" alt="">
-        <span>Nil Nag</span>
+        <img src="assets/mark-header.svg" width="32" height="32" alt="">
+        <span>Nil&nbsp;Nag</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="index.html">Home</a>
@@ -48,7 +49,7 @@
       <p class="lead">Nil Nag is a small <strong>for-profit Sole Proprietor studio</strong>—not a non-profit or charity. Inspired by Lichess, we publish plain-text double-entry books, per-app sales, allocated business costs, and decision triggers so you can see whether honest $0.99 software sustains itself without ads or tracking.</p>
       <p class="muted"><strong>Unaudited, self-prepared records. Not tax, legal, or investment advice.</strong> See our <a href="principles.html">12 principles &amp; traceability matrix</a> for what automated checks cover—and what they cannot verify.</p>
 
-      <div class="kpi-grid" aria-label="Financial snapshot as of 2026-12-29">
+      <div class="kpi-grid" role="group" aria-label="Financial snapshot as of 2026-12-29">
         <div class="kpi-card">
           <div class="kpi-value">$0.00</div>
           <div class="kpi-label">Net app sales (as of 2026-12-29)</div>
@@ -67,20 +68,20 @@
         </div>
       </div>
 
-      <p class="muted"><strong>Snapshot CSV downloads (zero trackers):</strong> <a href="data/journal.csv">journal.csv</a> &middot; <a href="data/accounts.csv">accounts.csv</a> &middot; <a href="data/allocations.csv">allocations.csv</a> &middot; <a href="data/api_equivalence.csv">api_equivalence.csv</a></p>
+      <p class="muted csv-links"><strong>Snapshot CSV downloads (zero trackers):</strong> <a href="data/journal.csv">journal.csv</a> &middot; <a href="data/accounts.csv">accounts.csv</a> &middot; <a href="data/allocations.csv">allocations.csv</a> &middot; <a href="data/api_equivalence.csv">api_equivalence.csv</a></p>
 
-      <h2>1. Per-app sales &amp; refunds (before studio-level store fees)</h2>
+      <h2 id="fin-sales-heading">Per-app sales &amp; refunds (before studio-level store fees)</h2>
       <p class="muted">Per-app sales granularity is enabled under Watchtower <strong>WT-06</strong>. Amounts show gross sales minus refunds before studio-level Apple commissions, taxes, and FX variances. Overall units sold: <strong>0</strong> &middot; Refunds: <strong>0</strong> (0.00%).</p>
-      <div class="table-wrap">
+      <div class="table-wrap" role="region" tabindex="0" aria-labelledby="fin-sales-heading">
         <table>
           <thead>
             <tr>
-              <th>App</th>
-              <th>Gross Units</th>
-              <th>Refunds (Rate)</th>
-              <th>Gross Sales</th>
-              <th>Refunds ($)</th>
-              <th>Net Sales</th>
+              <th scope="col">App</th>
+              <th scope="col">Gross Units</th>
+              <th scope="col">Refunds (Rate)</th>
+              <th scope="col">Gross Sales</th>
+              <th scope="col">Refunds ($)</th>
+              <th scope="col">Net Sales</th>
             </tr>
           </thead>
           <tbody>
@@ -90,14 +91,14 @@
         </table>
       </div>
 
-      <h2>2. Operating expenses (accrual, allocated business share)</h2>
-      <div class="table-wrap">
+      <h2 id="fin-expenses-heading">Operating expenses (accrual, allocated business share)</h2>
+      <div class="table-wrap" role="region" tabindex="0" aria-labelledby="fin-expenses-heading">
         <table>
           <thead>
             <tr>
-              <th>Account</th>
-              <th>Description</th>
-              <th>Amount</th>
+              <th scope="col">Account</th>
+              <th scope="col">Description</th>
+              <th scope="col">Amount</th>
             </tr>
           </thead>
           <tbody>
@@ -114,15 +115,15 @@
         </table>
       </div>
 
-      <h2>3. Dual cost view (actual allocated vs. theoretical API rates)</h2>
+      <h2 id="fin-dual-cost-heading">Dual cost view (actual allocated vs. theoretical API rates)</h2>
       <p><strong>View 1</strong> uses actual amortized and proportionally allocated business shares inside our double-entry books (following IRC &sect;162/&sect;262 proportional-use principles; confirm final tax treatment with a CPA). <strong>View 2</strong> is a transparency memo estimating what logged uncached, cached, and output tokens would cost at public pay-as-you-go API list rates—it never enters the Balance Sheet, Cash Flow, or IRS Schedule C.</p>
-      <div class="table-wrap">
+      <div class="table-wrap" role="region" tabindex="0" aria-labelledby="fin-dual-cost-heading">
         <table>
           <thead>
             <tr>
-              <th>Cost Basis / Metric</th>
-              <th>Amount</th>
-              <th>Treatment</th>
+              <th scope="col">Cost Basis / Metric</th>
+              <th scope="col">Amount</th>
+              <th scope="col">Treatment</th>
             </tr>
           </thead>
           <tbody>
@@ -134,18 +135,18 @@
         </table>
       </div>
 
-      <h3>Public business-share allocations</h3>
+      <h3 id="fin-allocations-heading">Public business-share allocations</h3>
       <p class="muted">Personal AI subscription totals, personal hours, and share percentages/ratios stay in a local gitignored worksheet. Note transparently that because Apple&rsquo;s standard $99/yr fee is public, publishing an active Apple business share can let readers approximate total active apps on that account.</p>
-      <div class="table-wrap">
+      <div class="table-wrap" role="region" tabindex="0" aria-labelledby="fin-allocations-heading">
         <table>
           <thead>
             <tr>
-              <th>Item</th>
-              <th>Role</th>
-              <th>Cycle</th>
-              <th>Monthly Amort.</th>
-              <th>Period Deductible</th>
-              <th>Status</th>
+              <th scope="col">Item</th>
+              <th scope="col">Role</th>
+              <th scope="col">Cycle</th>
+              <th scope="col">Monthly Amort.</th>
+              <th scope="col">Period Deductible</th>
+              <th scope="col">Status</th>
             </tr>
           </thead>
           <tbody>
@@ -155,14 +156,14 @@
         </table>
       </div>
 
-      <h2>4. Balance sheet (double-entry, signed equity)</h2>
+      <h2 id="fin-balance-sheet-heading">Balance sheet (double-entry, signed equity)</h2>
       <p class="muted">Automated check: <strong>Assets ($27.22) = Liabilities + Equity ($27.22)</strong> &mdash; <span class="badge-ok">Balanced</span>. Owner draws appear as negative equity deductions so displayed rows sum cleanly to total equity.</p>
-      <div class="table-wrap">
+      <div class="table-wrap" role="region" tabindex="0" aria-labelledby="fin-balance-sheet-heading">
         <table>
           <thead>
             <tr>
-              <th>Account</th>
-              <th>Balance</th>
+              <th scope="col">Account</th>
+              <th scope="col">Balance</th>
             </tr>
           </thead>
           <tbody>
@@ -179,14 +180,14 @@
         </table>
       </div>
 
-      <h2>5. Cash flow statement</h2>
+      <h2 id="fin-cash-flow-heading">Cash flow statement</h2>
       <p class="muted">Derived from cash-role account transactions &mdash; <span class="badge-ok">Reconciled</span></p>
-      <div class="table-wrap">
+      <div class="table-wrap" role="region" tabindex="0" aria-labelledby="fin-cash-flow-heading">
         <table>
           <thead>
             <tr>
-              <th>Category</th>
-              <th>Cash Movement</th>
+              <th scope="col">Category</th>
+              <th scope="col">Cash Movement</th>
             </tr>
           </thead>
           <tbody>
@@ -199,19 +200,19 @@
         </table>
       </div>
 
-      <h2>6. User letters</h2>
+      <h2 id="fin-letters-heading">User letters</h2>
       <article id="2026-Q4-prelaunch" class="letter-box" aria-label="Latest user letter 2026-Q4-prelaunch.md">
         <h3>User Letter — 2026 Q4 (Pre-Launch Baseline)</h3>
-        <p><strong>Period:</strong> 2026-Q4 (published December 29, 2026)</p>
+        <p><strong>Period:</strong> 2026-Q4 (ledger baseline December 29, 2026; app readiness note updated December 30, 2026)</p>
         <p><strong>Structure:</strong> For-profit Sole Proprietor (zero VC, zero debt, no outside investors)</p>
         <p>Welcome to <strong>Nil Nag</strong>&#x27;s first financial letter. We model these short notes on the kind of clear update a founder owes stakeholders—or a future non-profit board—written in plain language for the people who use our apps.</p>
         <h4>1. Key Numbers Snapshot</h4>
         <ul class="clean-list">
-        <li><strong>Net App Sales (Gross Minus Refunds):</strong> <code>$0.00</code> (0 units; <strong>Shrinkroll</strong> and <strong>Glovebook</strong> are in pre-launch spec and early scaffold status)</li>
+        <li><strong>Net App Sales (Gross Minus Refunds):</strong> <code>$0.00</code> (0 units as of the December 29, 2026 ledger baseline; <strong>December 30, 2026 update:</strong> <strong>Shrinkroll</strong> for iOS 17+ / iPadOS 17+ and <strong>Glovebook</strong> for iOS 17+ / iPadOS 17+ are now feature-complete and ready for TestFlight QA, with <strong>Glovebook</strong> macOS 14+ in local QA)</li>
         <li><strong>Server &amp; Hosting Costs:</strong> <code>$0.00</code> (strictly local-first per Principle <code>P-04</code>)</li>
         <li><strong>Paid User-Acquisition Ads:</strong> <code>$0.00</code> (zero paid ads per Principle <code>P-02</code>)</li>
         <li><strong>Custom Domain:</strong> <code>$0.00</code> (hosted free on GitHub Pages at <code>nilnag.github.io</code>)</li>
-        <li><strong>Allocated Shared Subscriptions (2026-12 Baseline):</strong> Apple Developer Program business share is <strong><code>$29.70/yr</code></strong> (12-month schedule <code>2026-12</code>–<code>2027-11</code>, amortized at <code>$2.48/mo</code> for Dec 2026–Oct 2027 with a <code>$2.42</code> Nov 2027 residual ahead of late-November renewal). December AI coding subscriptions business share is <strong><code>$132.00</code></strong>. Opening December accrual expenses total <strong><code>$134.48</code></strong> (<code>$27.22</code> prepaid remaining, funded via founder <code>Equity:OwnerContribution</code>). Personal subscription totals, active-hour counts, and share percentages stay strictly private in a gitignored worksheet. View 2 theoretical pay-as-you-go API token logging begins in Phase 2B (<code>Unavailable</code> today).</li>
+        <li><strong>Allocated Shared Subscriptions (2026-12 Baseline):</strong> Apple Developer Program business share is <strong><code>$29.70/yr</code></strong> (12-month schedule <code>2026-12</code>–<code>2027-11</code>, amortized at <code>$2.48/mo</code> for Dec 2026–Oct 2027 with a <code>$2.42</code> Nov 2027 residual ahead of late-November renewal). December AI coding subscriptions business share is <strong><code>$132.00</code></strong>. Opening December accrual expenses total <strong><code>$134.48</code></strong> (<code>-$134.48</code> pre-launch accrual surplus/deficit; <code>$27.22</code> prepaid remaining, funded via founder <code>Equity:OwnerContribution</code>). Personal subscription totals, active-hour counts, and share percentages stay strictly private in a gitignored worksheet. View 2 theoretical pay-as-you-go API token logging is <code>Unavailable</code> in this December 29 opening baseline and reports alongside future snapshots.</li>
         </ul>
         <h4>2. Governance &amp; Anti-Rug-Pull Commitments</h4>
         <p>We chose to stay a simple Sole Proprietor today so paperwork does not stall shipping <strong>Shrinkroll</strong> and <strong>Glovebook</strong>. At the same time, five commitments guide how we operate right now and keep a future LLC, steward-ownership, or non-profit path clean:</p>
@@ -229,36 +230,36 @@
         <li><strong>Automated ledger checks:</strong> Passing (<code>Assets == Liabilities + Equity</code>, reconciled Cash Flow, <code>$0.00</code> servers, <code>$0.00</code> paid ads).</li>
         </ul>
         <h4>4. What Happens Next</h4>
-        <p>Next is Phase 2B: completing <strong>Shrinkroll</strong> (POC #1) and <strong>Glovebook</strong> (POC #2) with full test suites, enrolling early in the <strong>Apple Small Business Program (15% fee tier)</strong> so the effective date precedes launch, running our <strong>USPTO Trademark Search</strong>, and launching on a 3-week stagger. Expect our next User Letter after Phase 3 <strong>Day 30</strong>.</p>
+        <p><strong>December 30, 2026 status update:</strong> Phase 2B implementation and offline test suites are complete—<strong>Shrinkroll</strong> (POC #1, iOS 17+ / iPadOS 17+) and <strong>Glovebook</strong> (POC #2, iOS 17+ / iPadOS 17+) are ready for TestFlight and physical-device QA (with <strong>Glovebook</strong> macOS 14+ in local QA while Mac App Sandbox, signing, archive, and screenshots remain open), and our DIY <strong>USPTO Trademark Knockout Search</strong> cleared <strong>Nil Nag</strong>, <strong>Shrinkroll</strong>, and <strong>Glovebook</strong> on December 29, 2026 (formal registration deferred under Watchtower <code>WT-04</code>). Next steps before App Store submission are physical-device QA, confirming <strong>Apple Small Business Program (15% fee tier)</strong> enrollment effective ahead of launch, and releasing on a 3-week stagger. Expect our next User Letter after Phase 3 <strong>Day 30</strong>.</p>
       </article>
 
-      <h2>7. Public strategic watchtowers</h2>
+      <h2 id="fin-watchtowers-heading">Public strategic watchtowers</h2>
       <p class="muted">Generated from the single source register. Full public rationale and the complete <strong>WT-05</strong> Phase 3 precedence matrix appear on our <a href="principles.html#watchtowers">Principles &amp; Watchtowers page</a>.</p>
-      <div class="table-wrap">
+      <div class="table-wrap" role="region" tabindex="0" aria-labelledby="fin-watchtowers-heading">
         <table>
           <thead>
             <tr>
-              <th>ID</th>
-              <th>Watchtower</th>
-              <th>Current Status</th>
-              <th>Trigger Threshold</th>
-              <th>Planned Action</th>
+              <th scope="col">ID</th>
+              <th scope="col">Watchtower</th>
+              <th scope="col">Current Status</th>
+              <th scope="col">Trigger Threshold</th>
+              <th scope="col">Planned Action</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>WT-01</strong></td><td>Legal Entity (Sole Proprietor → Single-Member LLC)</td><td>Sole Proprietor (pre-launch, <code>$0</code> formation cost)</td><td>Trailing 12-month gross revenue <strong><code>≥$5,000</code></strong>, OR steady-state net surplus <strong><code>≥$500/mo</code> for 3 consecutive months</strong>, OR launching a higher-liability category (health/medical/legal/tax), OR hiring paid contractors</td><td>Form a Single-Member LLC, obtain EIN + D-U-N-S, open dedicated business bank account, migrate Apple Developer membership to Organization, and confirm state filing fees with a CPA</td></tr>
-            <tr><td><strong>WT-02</strong></td><td>Long-Term Mission Lock (For-Profit → Non-Profit / Fiscal Sponsor / Steward-Owned)</td><td>Watching (repos isolated in <code>github.com/nilnag</code>; zero VC; Apple Dev account shared until <code>WT-01</code>)</td><td>Sustained net surplus <strong><code>≥$25,000/yr</code></strong>, OR <strong><code>≥5</code> live apps with <code>≥5,000</code> active buyers</strong> requesting continuity assurances, OR founder succession planning</td><td>Consult non-profit &amp; IP counsel on Fiscal Sponsorship (SFC / Open Collective), Public Benefit LLC / Steward Trust, Independent Non-Profit Operator (Ghost model), or Foundation-owned hybrid (Proton / Signal)</td></tr>
-            <tr><td><strong>WT-03</strong></td><td>Tax, Banking &amp; Small Business Program Readiness</td><td>Pre-revenue (<code>$0.00</code> sales; Dec 2026 business allocations active)</td><td><strong>(a)</strong> 1–2 Apple fiscal months before POC #1 launch; <strong>(b)</strong> First App Store payout; <strong>(c)</strong> Whole-return federal tax expected <strong><code>≥$1,000/yr</code></strong> (after withholding, credits, safe harbors) or net SE earnings <strong><code>≥$400/yr</code></strong>; <strong>(d)</strong> Annual tax season</td><td><strong>(a)</strong> Enroll in Apple Small Business Program (confirm associated-account eligibility; 15% starts 15 days after approval fiscal month ends); <strong>(b)</strong> Open separate checking account; <strong>(c)</strong> Review Form 1040-ES &amp; Schedule SE with CPA; <strong>(d)</strong> Prepare Schedule C (2026 Line 27b / Part V) <strong>with a CPA</strong> using <code>finances/reports/schedule-c-summary.md</code></td></tr>
-            <tr><td><strong>WT-04</strong></td><td>Trademark &amp; Custom Domain (<code>nilnag.app</code> / <code>nilnag.com</code>)</td><td>No custom domain (<code>nilnag.github.io</code>, <code>$0/yr</code>); DIY USPTO knockout clear 2026-12-29</td><td><strong>(a)</strong> Before POC #1 App Store submission; <strong>(b)</strong> Launch week or Cash Break-Even (<code>≥40</code> sales/mo); <strong>(c)</strong> Annual net surplus <strong><code>≥$10,000/yr</code></strong></td><td><strong>(a)</strong> Run formal <strong>USPTO Trademark Search</strong> (Class 9/42, <code>tmsearch.uspto.gov</code>); <strong>(b)</strong> Optionally register <code>nilnag.app</code> (~<code>$14/yr</code>) for press credibility; <strong>(c)</strong> Evaluate formal USPTO trademark registration with IP counsel</td></tr>
-            <tr><td><strong>WT-05</strong></td><td>Phase 3 60-Day Viability, Search Attribution &amp; Pricing Pivot</td><td>Armed for Phase 3 (portfolio Day 1 = POC #2 launch; each app also runs its own Days 31–60 clock)</td><td>Evaluated top-to-bottom under the 5-rule precedence matrix (first match wins) using <strong>App Store Connect App Analytics (<code>Source Type = App Store Search</code>)</strong></td><td>Apply the <code>WT-05</code> Phase 3 Precedence Decision Matrix (published at <code>principles.html#watchtowers</code>)</td></tr>
-            <tr><td><strong>WT-06</strong></td><td>Per-App Financial Granularity Risk</td><td>Per-app net sales ON (default)</td><td>Documented evidence of a targeted clone swarm or keyword hijack linked specifically to disclosing an obscure future app&#x27;s revenue (noting competitors can legally price down to <code>$0.29</code> or <code>$0</code>+ads regardless)</td><td>Review evidence publicly; move only the affected app to studio totals and log the decision and evidence on <code>site/finances.html</code></td></tr>
+            <tr><td class="col-id"><strong>WT-01</strong></td><td>Legal Entity (Sole Proprietor → Single-Member LLC)</td><td>Sole Proprietor (pre-launch, <code>$0</code> formation cost)</td><td>Trailing 12-month gross revenue <strong><code>≥$5,000</code></strong>, OR steady-state net surplus <strong><code>≥$500/mo</code> for 3 consecutive months</strong>, OR launching a higher-liability category (health/medical/legal/tax), OR hiring paid contractors</td><td>Form a Single-Member LLC, obtain EIN + D-U-N-S, open dedicated business bank account, migrate Apple Developer membership to Organization, and confirm state filing fees with a CPA</td></tr>
+            <tr><td class="col-id"><strong>WT-02</strong></td><td>Long-Term Mission Lock (For-Profit → Non-Profit / Fiscal Sponsor / Steward-Owned)</td><td>Watching (repos isolated in <code>github.com/nilnag</code>; zero VC; Apple Dev account shared until <code>WT-01</code>)</td><td>Sustained net surplus <strong><code>≥$25,000/yr</code></strong>, OR <strong><code>≥5</code> live apps with <code>≥5,000</code> active buyers</strong> requesting continuity assurances, OR founder succession planning</td><td>Consult non-profit &amp; IP counsel on Fiscal Sponsorship (SFC / Open Collective), Public Benefit LLC / Steward Trust, Independent Non-Profit Operator (Ghost model), or Foundation-owned hybrid (Proton / Signal)</td></tr>
+            <tr><td class="col-id"><strong>WT-03</strong></td><td>Tax, Banking &amp; Small Business Program Readiness</td><td>Pre-revenue (<code>$0.00</code> sales; Dec 2026 business allocations active)</td><td><strong>(a)</strong> 1–2 Apple fiscal months before POC #1 launch; <strong>(b)</strong> First App Store payout; <strong>(c)</strong> Whole-return federal tax expected <strong><code>≥$1,000/yr</code></strong> (after withholding, credits, safe harbors) or net SE earnings <strong><code>≥$400/yr</code></strong>; <strong>(d)</strong> Annual tax season</td><td><strong>(a)</strong> Enroll in Apple Small Business Program (confirm associated-account eligibility; 15% starts 15 days after approval fiscal month ends); <strong>(b)</strong> Open separate checking account; <strong>(c)</strong> Review Form 1040-ES &amp; Schedule SE with CPA; <strong>(d)</strong> Prepare Schedule C (2026 Line 27b / Part V) <strong>with a CPA</strong> using <code>finances/reports/schedule-c-summary.md</code></td></tr>
+            <tr><td class="col-id"><strong>WT-04</strong></td><td>Trademark &amp; Custom Domain (<code>nilnag.app</code> / <code>nilnag.com</code>)</td><td>No custom domain (<code>nilnag.github.io</code>, <code>$0/yr</code>); DIY USPTO knockout clear 2026-12-29</td><td><strong>(a)</strong> Before POC #1 App Store submission; <strong>(b)</strong> Launch week or Cash Break-Even (<code>≥40</code> sales/mo); <strong>(c)</strong> Annual net surplus <strong><code>≥$10,000/yr</code></strong></td><td><strong>(a)</strong> Run formal <strong>USPTO Trademark Search</strong> (Class 9/42, <code>tmsearch.uspto.gov</code>); <strong>(b)</strong> Optionally register <code>nilnag.app</code> (~<code>$14/yr</code>) for press credibility; <strong>(c)</strong> Evaluate formal USPTO trademark registration with IP counsel</td></tr>
+            <tr><td class="col-id"><strong>WT-05</strong></td><td>Phase 3 60-Day Viability, Search Attribution &amp; Pricing Pivot</td><td>Armed for Phase 3 (portfolio Day 1 = POC #2 launch; each app also runs its own Days 31–60 clock)</td><td>Evaluated top-to-bottom under the 5-rule precedence matrix (first match wins) using <strong>App Store Connect App Analytics (<code>Source Type = App Store Search</code>)</strong></td><td>Apply the <code>WT-05</code> Phase 3 Precedence Decision Matrix (published at <code>principles.html#watchtowers</code>)</td></tr>
+            <tr><td class="col-id"><strong>WT-06</strong></td><td>Per-App Financial Granularity Risk</td><td>Per-app net sales ON (default)</td><td>Documented evidence of a targeted clone swarm or keyword hijack linked specifically to disclosing an obscure future app&#x27;s revenue (noting competitors can legally price down to <code>$0.29</code> or <code>$0</code>+ads regardless)</td><td>Review evidence publicly; move only the affected app to studio totals and log the decision and evidence on <code>site/finances.html</code></td></tr>
           </tbody>
         </table>
       </div>
     </main>
 
     <footer class="site-footer">
-      <p>Nil Nag &middot; App code: AGPL-3.0 &middot; Site &amp; brand art: CC BY-NC-ND 4.0 &middot; Trademarks reserved &middot; Zero cookies.</p>
+      <p>Nil Nag &middot; App code: AGPL-3.0 &middot; Site &amp; brand art: CC BY-NC-ND 4.0 &middot; Fonts: SIL OFL 1.1 &middot; Trademarks reserved &middot; Zero cookies.</p>
       <div class="footer-links">
         <a href="https://github.com/nilnag">GitHub</a>
         <a href="principles.html">Principles</a>
