@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "org": "nilnag",
+  "generated_from": "catalog/coming-soon.json",
+  "updated_at": null,
+  "concepts": [
+    {
+      "slug": "exif-scrubber",
+      "name": "EXIF Scrubber",
+      "subtitle": "Photo & PDF privacy scrubber + true redactor",
+      "summary": "Strip hidden GPS pins, camera serials, and PDF author tags\u2014then permanently flatten redacted text and faces before you share.",
+      "status_label": "Coming soon",
+      "category": "Media privacy",
+      "default_order": 0,
+      "stars": 0
+    },
+    {
+      "slug": "recovery-binder",
+      "name": "Recovery Binder",
+      "subtitle": "Home insurance inventory & claim binder",
+      "summary": "Walk room by room to log belongings, serial numbers, and receipts locally, then export a claim-ready PDF and portable backup.",
+      "status_label": "Coming soon",
+      "category": "Home prep",
+      "default_order": 1,
+      "stars": 0
+    },
+    {
+      "slug": "receipt-ocr",
+      "name": "Receipt OCR",
+      "subtitle": "Private receipt, warranty & expense OCR log",
+      "summary": "Scan paper receipts and warranty cards on-device to extract dates, totals, and return windows into an exportable local log.",
+      "status_label": "Coming soon",
+      "category": "Personal records",
+      "default_order": 2,
+      "stars": 0
+    },
+    {
+      "slug": "whiskers-and-wings",
+      "name": "Whiskers & Wings",
+      "subtitle": "Calm, ad-free mobile game",
+      "summary": "A gentle placeholder concept for an unhurried, ad-free game designed to be played offline without energy timers or loot boxes.",
+      "status_label": "Coming soon",
+      "category": "Calm game",
+      "default_order": 3,
+      "stars": 0
+    },
+    {
+      "slug": "still-soundscapes",
+      "name": "Still",
+      "subtitle": "Offline ambient soundscapes for focus & rest",
+      "summary": "A quiet placeholder concept for bundled offline soundscapes without monthly audio subscriptions, accounts, or autoplay feeds.",
+      "status_label": "Coming soon",
+      "category": "Soundscapes",
+      "default_order": 4,
+      "stars": 0
+    }
+  ]
+}

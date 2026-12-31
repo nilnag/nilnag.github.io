@@ -748,8 +748,8 @@
     }
   ],
   "narrative": {
-    "northStar": "Anansi's Shattered Pot — Dual-Firing Clay",
-    "overview": "In the West African story of Anansi and the pot of wisdom, hoarded knowledge scatters into the public commons when the clay vessel shatters. Nil Nag translates that gesture into physical earthenware craft: one iron-bearing river clay body expressed across two honest kiln atmospheres. In daylight oxidation firing, oxygen turns the burnished mineral body into sun-baked buff slip and fired terracotta; in night reduction smudge firing, smothered embers transform the exact same clay body into velvety, dead-matte smoke-fired blackware.\n\nEvery surface feels hand-trimmed, pebble-burnished, and stamped directly with permanent maker seals rather than dressed in ephemeral SaaS marketing chrome. We reject cold blue-gray dark themes, glossy skeuomorphic plastic, neon glow halos, floating glassmorphism blurs, gradient headlines, kicker eyebrows above headings, and three-column SaaS feature-card grids. Tactility comes strictly from subtle pre-baked mineral speckle, fixed 135-degree top-left studio light, single-pixel arris catchlights, and shallow blind-embossed pottery arcs reserved exclusively for the homepage Persuade canvas.\n\nOn Read surfaces—financial ledgers, operating principles, recommended peers, privacy rules, and support answers—ornament steps completely aside so tabular numbers and plain-language facts command full visual quiet.",
+    "northStar": "Anansi's Shattered Pot \u2014 Dual-Firing Clay",
+    "overview": "In the West African story of Anansi and the pot of wisdom, hoarded knowledge scatters into the public commons when the clay vessel shatters. Nil Nag translates that gesture into physical earthenware craft: one iron-bearing river clay body expressed across two honest kiln atmospheres. In daylight oxidation firing, oxygen turns the burnished mineral body into sun-baked buff slip and fired terracotta; in night reduction smudge firing, smothered embers transform the exact same clay body into velvety, dead-matte smoke-fired blackware.\n\nEvery surface feels hand-trimmed, pebble-burnished, and stamped directly with permanent maker seals rather than dressed in ephemeral SaaS marketing chrome. We reject cold blue-gray dark themes, glossy skeuomorphic plastic, neon glow halos, floating glassmorphism blurs, gradient headlines, kicker eyebrows above headings, and three-column SaaS feature-card grids. Tactility comes strictly from subtle pre-baked mineral speckle, fixed 135-degree top-left studio light, single-pixel arris catchlights, and shallow blind-embossed pottery arcs reserved exclusively for the homepage Persuade canvas.\n\nOn Read surfaces\u2014financial ledgers, operating principles, recommended peers, privacy rules, and support answers\u2014ornament steps completely aside so tabular numbers and plain-language facts command full visual quiet.",
     "keyCharacteristics": [
       "Dual-firing earthenware unity connecting Warm Sun-Baked Buff Slip (Light Mode) and Smoke-Fired Blackware (Dark Mode) as one physical object.",
       "Three strict non-nested elevation planes under fixed 135-degree top-left light: Ground (Plane 0), Raised Clay Slab (Plane +1), and Debossed Kiln Seal (Plane -1).",
@@ -770,7 +770,7 @@
       },
       {
         "name": "The Tabular Ledger Rule",
-        "body": "Financial data, ledger and comparison tables, KPI values, status badges, app metadata strips, and debossed kiln-seal stamps render with `font-variant-numeric: tabular-nums` so digits align cleanly across rows and counts, while display headings (`h1`–`h4`) and running body prose keep natural proportional numerals.",
+        "body": "Financial data, ledger and comparison tables, KPI values, status badges, app metadata strips, and debossed kiln-seal stamps render with `font-variant-numeric: tabular-nums` so digits align cleanly across rows and counts, while display headings (`h1`\u2013`h4`) and running body prose keep natural proportional numerals.",
         "section": "typography"
       },
       {
@@ -802,6 +802,6 @@
   "designMdFingerprint": {
     "algorithm": "sha256",
     "normalization": "lf-v1",
-    "digest": "cc884925e00e9517ff119c263494c5fdb0a1630b53a81c2b327d537b43b0e73c"
+    "digest": "823f3e49c983f5b0af2bef1efaca950cc0894ef9b5a78b7707044f505939f61e"
   }
 }

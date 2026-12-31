@@ -1,5 +1,8 @@
 .DS_Store
 .t3/
+_site/
+__pycache__/
+*.pyc
 .impeccable/config.local.json
 .impeccable/hook.cache.json
 .impeccable/mocks/

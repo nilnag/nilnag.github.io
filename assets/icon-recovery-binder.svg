@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Recovery Binder concept icon">
+  <style>
+    .tile { fill: #EFE5D8; stroke: #C5B49F; }
+    .rim { stroke: #FFFDF9; stroke-opacity: 0.72; }
+    .cast { fill: #1B1512; fill-opacity: 0.14; }
+    .sheet-back { fill: #FAF4EC; stroke: #B5A38E; stroke-width: 0.9; }
+    .sheet-front { fill: #B85214; stroke: #E89B54; stroke-width: 0.9; }
+    .lens-ring { fill: #F3EAE0; fill-opacity: 0.92; }
+    .mountain { fill: #1B1512; fill-opacity: 0.38; }
+    .redact-bar { fill: #1B1512; }
+    .redact-edge { fill: #E89B54; fill-opacity: 0.7; }
+    .jade-main { fill: #0D5E43; }
+    .check-stroke { fill: none; stroke: #FFFDF9; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .tab-a { fill: #0D5E43; }
+    .tab-b { fill: #E89B54; }
+    .tab-c { fill: #1B1512; }
+    .cover-depth { fill: #5E2504; }
+    .cover-main { fill: #B85214; }
+    .cover-spine { fill: #7A3106; }
+    .rim-line { fill: none; stroke: #E89B54; stroke-opacity: 0.65; stroke-width: 1.1; stroke-linecap: round; }
+    .stitch { fill: #FAF4EC; }
+    .house-well { fill: #0D5E43; }
+    .house-door { fill: #FAF4EC; }
+    .ink-line { fill: #1B1512; fill-opacity: 0.78; }
+    .ink-muted { fill: #B5A38E; }
+    .scan-band { fill: #B85214; fill-opacity: 0.2; }
+    .scan-line { fill: none; stroke: #B85214; stroke-width: 1.9; stroke-linecap: round; }
+    .wing-back { fill: #B85214; }
+    .wing-front { fill: #E89B54; }
+    .head-clay { fill: #0D5E43; }
+    .eye-dot { fill: #FAF4EC; }
+    .whisker { fill: none; stroke: #FAF4EC; stroke-width: 1.2; stroke-linecap: round; }
+    .ripple-outer { fill: none; stroke: #0D5E43; stroke-width: 2.2; stroke-linecap: round; stroke-opacity: 0.42; }
+    .ripple-mid { fill: none; stroke: #0D5E43; stroke-width: 2.5; stroke-linecap: round; stroke-opacity: 0.72; }
+    .ripple-arc { fill: none; stroke: #B85214; stroke-width: 2.8; stroke-linecap: round; }
+    .ripple-arc-low { fill: none; stroke: #E89B54; stroke-width: 2.8; stroke-linecap: round; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #1B1714; stroke: #332B25; }
+      .rim { stroke: #F4EFE8; stroke-opacity: 0.12; }
+      .cast { fill: #070504; fill-opacity: 0.56; }
+      .redact-bar { fill: #0D0B0A; }
+      .sheet-back { fill: #E6DDD2; stroke: #8A7C6E; }
+      .jade-main { fill: #53CFA0; }
+      .tab-a { fill: #53CFA0; }
+      .tab-c { fill: #463D36; }
+      .house-well { fill: #53CFA0; }
+      .head-clay { fill: #2E9E75; }
+      .ripple-outer { stroke: #53CFA0; }
+      .ripple-mid { stroke: #53CFA0; }
+      .check-stroke { stroke: #171412; }
+      .scan-line { stroke: #F2AE6F; }
+    }
+  </style>
+  <rect class="tile" x="2" y="2" width="60" height="60" rx="14" stroke-width="1.2"/>
+  <rect class="rim" x="3.2" y="3.2" width="57.6" height="57.6" rx="12.8" fill="none" stroke-width="1"/>
+  <rect class="cast" fill-opacity="0.14" x="16" y="15" width="34" height="39" rx="5.5"/>
+  <rect class="sheet-back" stroke="#B5A38E" stroke-width="0.9" x="42" y="15" width="5" height="36" rx="1.5"/>
+  <rect class="tab-a" x="45.6" y="19" width="3.4" height="7" rx="1.1"/>
+  <rect class="tab-b" x="45.6" y="28.5" width="3.4" height="7" rx="1.1"/>
+  <rect class="tab-c" x="45.6" y="38" width="3.4" height="7" rx="1.1"/>
+  <rect class="cover-depth" x="15" y="14.5" width="30.5" height="38" rx="5"/>
+  <rect class="cover-main" x="15" y="12.5" width="30.5" height="37.5" rx="5"/>
+  <path class="cover-spine" d="M20.5 12.5H23V50H20.5C17.46 50 15 47.54 15 44.5V18C15 14.96 17.46 12.5 20.5 12.5Z"/>
+  <path class="rim-line" stroke="#E89B54" stroke-opacity="0.65" stroke-width="1.1" stroke-linecap="round" d="M16.2 46V18C16.2 15.5 18 13.7 20.5 13.7H40.5"/>
+  <rect class="stitch" x="17.2" y="20" width="3.6" height="1.6" rx="0.8"/>
+  <rect class="stitch" x="17.2" y="30.5" width="3.6" height="1.6" rx="0.8"/>
+  <rect class="stitch" x="17.2" y="41" width="3.6" height="1.6" rx="0.8"/>
+  <path class="house-well" d="M33.8 23.2 L41.2 29.3 V37.8 C41.2 38.7 40.5 39.4 39.6 39.4 H28 C27.1 39.4 26.4 38.7 26.4 37.8 V29.3 Z"/>
+  <rect class="house-door" x="31.8" y="32.2" width="4" height="7.2" rx="0.9"/>
+</svg>

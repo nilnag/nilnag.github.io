@@ -25,6 +25,7 @@ A studio whose everyday promises can be inspected rather than taken on faith: fl
 - Paired with the GitHub organization profile (`nilnag/.github`) and per-app Project Pages (`https://nilnag.github.io/<app-slug>/`).
 - **Surface modes:** `index.html` is a **Persuade** surface; `mission.html`, `principles.html`, `finances.html`, `recommended.html`, `privacy.html`, and `support.html` are **Read** surfaces.
 - `finances.html` and `principles.html` are generated automatically from CSV ledgers and `docs/WATCHTOWERS.md` by `scripts/generate_finances.py` via `scripts/finances_lib/site_render.py`.
+- The `#coming-soon` section on `index.html` is populated from `data/coming-soon.json` (generated from umbrella `catalog/coming-soon.json`) by `.github/scripts/refresh_coming_soon.py` during GitHub Actions Pages builds (`.github/workflows/pages.yml`), baking live GitHub star counts and vote-sorted order into static HTML with zero JavaScript.
 
 ## Capabilities and Constraints
 

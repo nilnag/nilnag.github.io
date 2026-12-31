@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="EXIF Scrubber concept icon">
+  <style>
+    .tile { fill: #EFE5D8; stroke: #C5B49F; }
+    .rim { stroke: #FFFDF9; stroke-opacity: 0.72; }
+    .cast { fill: #1B1512; fill-opacity: 0.14; }
+    .sheet-back { fill: #FAF4EC; stroke: #B5A38E; stroke-width: 0.9; }
+    .sheet-front { fill: #B85214; stroke: #E89B54; stroke-width: 0.9; }
+    .lens-ring { fill: #F3EAE0; fill-opacity: 0.92; }
+    .mountain { fill: #1B1512; fill-opacity: 0.38; }
+    .redact-bar { fill: #1B1512; }
+    .redact-edge { fill: #E89B54; fill-opacity: 0.7; }
+    .jade-main { fill: #0D5E43; }
+    .check-stroke { fill: none; stroke: #FFFDF9; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .tab-a { fill: #0D5E43; }
+    .tab-b { fill: #E89B54; }
+    .tab-c { fill: #1B1512; }
+    .cover-depth { fill: #5E2504; }
+    .cover-main { fill: #B85214; }
+    .cover-spine { fill: #7A3106; }
+    .rim-line { fill: none; stroke: #E89B54; stroke-opacity: 0.65; stroke-width: 1.1; stroke-linecap: round; }
+    .stitch { fill: #FAF4EC; }
+    .house-well { fill: #0D5E43; }
+    .house-door { fill: #FAF4EC; }
+    .ink-line { fill: #1B1512; fill-opacity: 0.78; }
+    .ink-muted { fill: #B5A38E; }
+    .scan-band { fill: #B85214; fill-opacity: 0.2; }
+    .scan-line { fill: none; stroke: #B85214; stroke-width: 1.9; stroke-linecap: round; }
+    .wing-back { fill: #B85214; }
+    .wing-front { fill: #E89B54; }
+    .head-clay { fill: #0D5E43; }
+    .eye-dot { fill: #FAF4EC; }
+    .whisker { fill: none; stroke: #FAF4EC; stroke-width: 1.2; stroke-linecap: round; }
+    .ripple-outer { fill: none; stroke: #0D5E43; stroke-width: 2.2; stroke-linecap: round; stroke-opacity: 0.42; }
+    .ripple-mid { fill: none; stroke: #0D5E43; stroke-width: 2.5; stroke-linecap: round; stroke-opacity: 0.72; }
+    .ripple-arc { fill: none; stroke: #B85214; stroke-width: 2.8; stroke-linecap: round; }
+    .ripple-arc-low { fill: none; stroke: #E89B54; stroke-width: 2.8; stroke-linecap: round; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #1B1714; stroke: #332B25; }
+      .rim { stroke: #F4EFE8; stroke-opacity: 0.12; }
+      .cast { fill: #070504; fill-opacity: 0.56; }
+      .redact-bar { fill: #0D0B0A; }
+      .sheet-back { fill: #E6DDD2; stroke: #8A7C6E; }
+      .jade-main { fill: #53CFA0; }
+      .tab-a { fill: #53CFA0; }
+      .tab-c { fill: #463D36; }
+      .house-well { fill: #53CFA0; }
+      .head-clay { fill: #2E9E75; }
+      .ripple-outer { stroke: #53CFA0; }
+      .ripple-mid { stroke: #53CFA0; }
+      .check-stroke { stroke: #171412; }
+      .scan-line { stroke: #F2AE6F; }
+    }
+  </style>
+  <rect class="tile" x="2" y="2" width="60" height="60" rx="14" stroke-width="1.2"/>
+  <rect class="rim" x="3.2" y="3.2" width="57.6" height="57.6" rx="12.8" fill="none" stroke-width="1"/>
+  <rect class="cast" fill-opacity="0.14" x="16.5" y="15.5" width="32" height="36" rx="4.5"/>
+  <rect class="sheet-back" stroke="#B5A38E" stroke-width="0.9" x="19" y="12.5" width="29" height="34" rx="4"/>
+  <rect class="sheet-front" stroke="#E89B54" stroke-width="0.9" x="15" y="15.5" width="29" height="34" rx="4"/>
+  <circle class="lens-ring" fill-opacity="0.92" cx="25.5" cy="25.5" r="4.2"/>
+  <path class="mountain" fill-opacity="0.38" d="M19 41 L26.5 32.5 L31.5 37.5 L35.5 33.5 L40 41 Z"/>
+  <rect class="redact-bar" x="18.5" y="29" width="22" height="6.2" rx="1.6" transform="rotate(-14 29.5 32.1)"/>
+  <rect class="redact-edge" fill-opacity="0.7" x="19.4" y="29.7" width="19.8" height="1.1" rx="0.55" transform="rotate(-14 29.5 32.1)"/>
+  <polygon class="jade-main" points="44.5,35 51.5,42 44.5,49 37.5,42"/>
+  <path class="check-stroke" stroke="#FFFDF9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M41.3 42.1 L43.6 44.4 L48 39.8"/>
+</svg>

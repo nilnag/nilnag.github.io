@@ -271,9 +271,13 @@ Calm companion action routing visitors to ethical peer alternatives (`Browse 12 
 Primary Plane `+1` container for pre-launch app showcases (`Shrinkroll`, `Glovebook`) and homepage proof summaries (`Open Books`, `12 free, open & fair peers`).
 - **Shape & anatomy:** `10px` radius, `22px 24px` padding (`20px` on mobile), `1px solid var(--clay-border)`, repeating `128px` matte mineral grain, top inner catchlight, and soft bottom contact shadow. Internal rows separate with flat `1px` hairlines rather than nested boxes.
 
-### Debossed Kiln-Seal Stamp (`.kiln-seal`, `.kiln-seal-jade`)
-Signature Plane `-1` factual maker's impression (`$0.99 paid upfront`, `AGPL-3.0 source`, `Data Not Collected`, `Ready for TestFlight QA`).
-- **Shape & anatomy:** `8px` radius (`9px 14px` padding) with a `16x16px` monotone `1.4px`-stroke inline SVG icon for hero guarantees, or `6px` radius (`5px 10px` padding) in Onyina Jade (`--semantic-safe`) for app QA status stamps. Static and non-interactive by contract.
+### Debossed Kiln-Seal Stamp (`.kiln-seal`, `.kiln-seal-jade`, `.kiln-seal-ochre`, `.star-seal`)
+Signature Plane `-1` factual maker's impression (`$0.99 paid upfront`, `AGPL-3.0 source`, `Data Not Collected`, `Ready for TestFlight QA`, `Coming soon`, and build-time GitHub star counts).
+- **Shape & anatomy:** `8px` radius (`9px 14px` padding) with a `16x16px` monotone `1.4px`-stroke inline SVG icon for hero guarantees, or `6px` radius (`5px 10px` padding) in Onyina Jade (`--semantic-safe`) for pre-launch app QA stamps, Burnished Kiln Ochre (`--semantic-caution`) for `Coming soon` concept status stamps, and ink + terracotta star icon (`14x14px`) for `.star-seal` build-time star counts. Static and non-interactive by contract.
+
+### Coming Soon Concept Card (`.concept-card`, `.star-vote-link`)
+Dashed-border Plane `+1` variant of `.clay-slab` (`border-style: dashed; border-color: var(--concept-border)`) used in `#coming-soon` on `index.html` to visually distinguish unbuilt working concepts from pre-launch QA apps (`Shrinkroll`, `Glovebook`). `--concept-border` steps slightly higher-contrast than `--clay-border` (`#A8947D` Light / `#4A4038` Dark; reverts to `1.5px` `--clay-border` under `prefers-contrast: more`) so the dashed outline stays legible.
+- **Shape & anatomy:** `48x48px` local SVG concept icon, working title + subtitle, concise summary, hairline-separated status row (`.kiln-seal-ochre`, `.star-seal` using visually hidden `.sr-only` context text, category), and action row pairing the Plane `+1` `.star-vote-link` (`44px` tall, `border: 1px solid var(--clay-border)`, hovers to Fired Terracotta) with `Concept page`.
 
 ### Studio Header & Navigation (`.site-header`, `.brand`, `.nav-links`)
 Shared top bar across all seven pages.
