@@ -17,7 +17,10 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: false
+  # Cancel stale deploys instead of queueing them: a queued deploy's artifact
+  # re-upload can duplicate the "github-pages" artifact on one run, which makes
+  # deploy-pages fail permanently ("Multiple artifacts named github-pages").
+  cancel-in-progress: true
 
 jobs:
   deploy:
